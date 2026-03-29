@@ -1,0 +1,19 @@
+# Core dependencies
+insightface>=0.7
+onnxruntime>=1.16
+opencv-python>=4.8
+numpy>=1.24
+pandas>=2.0
+
+# Whisper
+openai-whisper>=20231117
+torch>=2.0
+torchaudio>=2.0
+
+# Optional: Audio enhancement for noisy environments
+# uncomment if needed:
+# resemble-enhance>=1.0
+
+# Optional: FastAPI server
+# fastapi>=0.100
+# uvicorn>=0.23
