@@ -1,0 +1,3938 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "evidence_json": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/florence_full_20min_evidence.json",
+  "sim_threshold": 0.45,
+  "face_model": "buffalo_s",
+  "det_size": 640,
+  "det_thresh": 0.2,
+  "margin": 0.12,
+  "only_six_face": true,
+  "buckets": [
+    {
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            495.67999267578125,
+            33.63100051879883,
+            635.8399658203125,
+            300.989013671875
+          ],
+          "crop_xyxy": [
+            478,
+            1,
+            640,
+            333
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1293,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0727,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6143,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0809,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0739,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            11.84000015258789,
+            34.30699920654297,
+            136.63999938964844,
+            288.8210144042969
+          ],
+          "crop_xyxy": [
+            0,
+            3,
+            151,
+            319
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            131.52000427246094,
+            41.404998779296875,
+            230.72000122070312,
+            275.97698974609375
+          ],
+          "crop_xyxy": [
+            119,
+            13,
+            242,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "man",
+          "bbox_xyxy": [
+            326.0799865722656,
+            42.75699996948242,
+            416.9599914550781,
+            274.2869873046875
+          ],
+          "crop_xyxy": [
+            315,
+            14,
+            427,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            231.36000061035156,
+            44.78499984741211,
+            335.67999267578125,
+            272.93499755859375
+          ],
+          "crop_xyxy": [
+            218,
+            17,
+            348,
+            300
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 19,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.8800048828125,
+            47.82699966430664,
+            509.7599792480469,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            520,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            493.7599792480469,
+            33.292999267578125,
+            634.5599975585938,
+            299.6369934082031
+          ],
+          "crop_xyxy": [
+            476,
+            1,
+            640,
+            331
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0926,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.1258,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6621,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.041,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0756,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            33.63100051879883,
+            139.83999633789062,
+            299.29901123046875
+          ],
+          "crop_xyxy": [
+            0,
+            1,
+            155,
+            331
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0842,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0716,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0542,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0348,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.5451,
+              "hit": true
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            130.87998962402344,
+            35.99700164794922,
+            238.39999389648438,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            117,
+            7,
+            251,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "man",
+          "bbox_xyxy": [
+            325.44000244140625,
+            42.08100128173828,
+            415.67999267578125,
+            273.9490051269531
+          ],
+          "crop_xyxy": [
+            314,
+            14,
+            426,
+            301
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            417.5999755859375,
+            47.48899841308594,
+            509.1199951171875,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            406,
+            20,
+            520,
+            303
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            239.67999267578125,
+            46.474998474121094,
+            323.5199890136719,
+            272.93499755859375
+          ],
+          "crop_xyxy": [
+            229,
+            19,
+            333,
+            300
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            496.9599914550781,
+            34.30699920654297,
+            634.5599975585938,
+            298.96099853515625
+          ],
+          "crop_xyxy": [
+            480,
+            2,
+            640,
+            330
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1029,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0305,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.593,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0048,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0351,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            11.84000015258789,
+            33.63100051879883,
+            140.47999572753906,
+            299.6369934082031
+          ],
+          "crop_xyxy": [
+            0,
+            1,
+            155,
+            331
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            135.36000061035156,
+            41.404998779296875,
+            232.63999938964844,
+            275.97698974609375
+          ],
+          "crop_xyxy": [
+            123,
+            13,
+            244,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            326.0799865722656,
+            42.41899871826172,
+            417.5999755859375,
+            277.3290100097656
+          ],
+          "crop_xyxy": [
+            315,
+            14,
+            428,
+            305
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            416.9599914550781,
+            49.17900085449219,
+            509.1199951171875,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            405,
+            22,
+            520,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            239.0399932861328,
+            47.1510009765625,
+            322.8800048828125,
+            273.9490051269531
+          ],
+          "crop_xyxy": [
+            228,
+            19,
+            332,
+            301
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 11,
+          "label": "man",
+          "bbox_xyxy": [
+            495.03997802734375,
+            32.95500183105469,
+            635.2000122070312,
+            298.2850036621094
+          ],
+          "crop_xyxy": [
+            478,
+            1,
+            640,
+            330
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1202,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.1215,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6055,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0199,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.047,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            34.64500045776367,
+            141.1199951171875,
+            300.989013671875
+          ],
+          "crop_xyxy": [
+            0,
+            2,
+            156,
+            332
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0413,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.019,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0512,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0641,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.5054,
+              "hit": true
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            127.04000091552734,
+            43.095001220703125,
+            229.44000244140625,
+            276.31500244140625
+          ],
+          "crop_xyxy": [
+            114,
+            15,
+            241,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            326.0799865722656,
+            40.729000091552734,
+            421.44000244140625,
+            277.3290100097656
+          ],
+          "crop_xyxy": [
+            314,
+            12,
+            432,
+            305
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.239990234375,
+            47.48899841308594,
+            509.1199951171875,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            520,
+            303
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            235.83999633789062,
+            45.46099853515625,
+            324.1600036621094,
+            271.5830078125
+          ],
+          "crop_xyxy": [
+            225,
+            18,
+            334,
+            298
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            496.3199768066406,
+            32.27899932861328,
+            635.2000122070312,
+            297.9469909667969
+          ],
+          "crop_xyxy": [
+            479,
+            0,
+            640,
+            329
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0403,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.1229,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6085,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0607,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            33.292999267578125,
+            141.1199951171875,
+            296.2569885253906
+          ],
+          "crop_xyxy": [
+            0,
+            1,
+            156,
+            327
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            133.44000244140625,
+            40.053001403808594,
+            231.36000061035156,
+            275.97698974609375
+          ],
+          "crop_xyxy": [
+            121,
+            11,
+            243,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            325.44000244140625,
+            43.095001220703125,
+            418.239990234375,
+            278.0050048828125
+          ],
+          "crop_xyxy": [
+            314,
+            14,
+            429,
+            306
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.8800048828125,
+            48.165000915527344,
+            510.3999938964844,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            521,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            238.39999389648438,
+            47.48899841308594,
+            324.79998779296875,
+            270.9070129394531
+          ],
+          "crop_xyxy": [
+            228,
+            20,
+            335,
+            297
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 11,
+          "label": "man",
+          "bbox_xyxy": [
+            495.03997802734375,
+            31.94099998474121,
+            634.5599975585938,
+            297.9469909667969
+          ],
+          "crop_xyxy": [
+            478,
+            0,
+            640,
+            329
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1281,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0704,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6274,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0111,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0304,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            33.96900177001953,
+            136.63999938964844,
+            289.49700927734375
+          ],
+          "crop_xyxy": [
+            0,
+            3,
+            151,
+            320
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0741,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.1274,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0558,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.5395,
+              "hit": true
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            127.68000030517578,
+            38.70100021362305,
+            235.83999633789062,
+            296.2569885253906
+          ],
+          "crop_xyxy": [
+            114,
+            7,
+            248,
+            327
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            318.3999938964844,
+            41.404998779296875,
+            422.7200012207031,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            305,
+            13,
+            435,
+            303
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            416.9599914550781,
+            47.48899841308594,
+            509.7599792480469,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            405,
+            20,
+            520,
+            303
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            237.75999450683594,
+            46.474998474121094,
+            323.5199890136719,
+            270.9070129394531
+          ],
+          "crop_xyxy": [
+            227,
+            19,
+            333,
+            297
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            496.3199768066406,
+            32.95500183105469,
+            636.47998046875,
+            298.62298583984375
+          ],
+          "crop_xyxy": [
+            479,
+            1,
+            640,
+            330
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1045,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0971,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.5898,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0524,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            37.01100158691406,
+            136.63999938964844,
+            284.427001953125
+          ],
+          "crop_xyxy": [
+            0,
+            7,
+            151,
+            314
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            129.59999084472656,
+            37.6870002746582,
+            239.0399932861328,
+            296.2569885253906
+          ],
+          "crop_xyxy": [
+            116,
+            6,
+            252,
+            327
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            326.0799865722656,
+            43.43299865722656,
+            419.5199890136719,
+            276.6529846191406
+          ],
+          "crop_xyxy": [
+            314,
+            15,
+            430,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.8800048828125,
+            48.165000915527344,
+            510.3999938964844,
+            276.31500244140625
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            521,
+            303
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            239.67999267578125,
+            46.8129997253418,
+            325.44000244140625,
+            270.9070129394531
+          ],
+          "crop_xyxy": [
+            229,
+            19,
+            335,
+            297
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            494.3999938964844,
+            31.60300064086914,
+            635.2000122070312,
+            298.96099853515625
+          ],
+          "crop_xyxy": [
+            477,
+            0,
+            640,
+            331
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0814,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0922,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6361,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0084,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0453,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            15.039999961853027,
+            34.30699920654297,
+            141.75999450683594,
+            300.6510009765625
+          ],
+          "crop_xyxy": [
+            0,
+            2,
+            156,
+            332
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            133.44000244140625,
+            39.03900146484375,
+            237.75999450683594,
+            303.3550109863281
+          ],
+          "crop_xyxy": [
+            120,
+            7,
+            250,
+            335
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            325.44000244140625,
+            43.43299865722656,
+            418.8800048828125,
+            277.3290100097656
+          ],
+          "crop_xyxy": [
+            314,
+            15,
+            430,
+            305
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.239990234375,
+            47.82699966430664,
+            509.7599792480469,
+            276.6529846191406
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            520,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            238.39999389648438,
+            46.137001037597656,
+            324.1600036621094,
+            271.9209899902344
+          ],
+          "crop_xyxy": [
+            228,
+            19,
+            334,
+            299
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 11,
+          "label": "man",
+          "bbox_xyxy": [
+            496.3199768066406,
+            33.63100051879883,
+            635.8399658203125,
+            304.7070007324219
+          ],
+          "crop_xyxy": [
+            479,
+            1,
+            640,
+            337
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0978,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0297,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6099,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0227,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0859,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            16.959999084472656,
+            34.30699920654297,
+            135.36000061035156,
+            283.7510070800781
+          ],
+          "crop_xyxy": [
+            2,
+            4,
+            149,
+            313
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            132.16000366210938,
+            41.404998779296875,
+            235.1999969482422,
+            296.5950012207031
+          ],
+          "crop_xyxy": [
+            119,
+            10,
+            247,
+            327
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0498,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0148,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            318.3999938964844,
+            42.41899871826172,
+            421.44000244140625,
+            278.0050048828125
+          ],
+          "crop_xyxy": [
+            306,
+            14,
+            433,
+            306
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.8800048828125,
+            47.82699966430664,
+            511.03997802734375,
+            276.9909973144531
+          ],
+          "crop_xyxy": [
+            407,
+            20,
+            522,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            239.67999267578125,
+            46.137001037597656,
+            328.0,
+            271.9209899902344
+          ],
+          "crop_xyxy": [
+            229,
+            19,
+            338,
+            299
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            495.67999267578125,
+            33.63100051879883,
+            634.5599975585938,
+            303.6929931640625
+          ],
+          "crop_xyxy": [
+            479,
+            1,
+            640,
+            336
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0591,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0491,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.5877,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0467,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0611,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            15.679999351501465,
+            35.32099914550781,
+            135.36000061035156,
+            283.4129943847656
+          ],
+          "crop_xyxy": [
+            1,
+            5,
+            149,
+            313
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0723,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0204,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.6162,
+              "hit": true
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            132.8000030517578,
+            39.03900146484375,
+            238.39999389648438,
+            296.5950012207031
+          ],
+          "crop_xyxy": [
+            120,
+            8,
+            251,
+            327
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            324.79998779296875,
+            43.43299865722656,
+            418.239990234375,
+            295.2430114746094
+          ],
+          "crop_xyxy": [
+            313,
+            13,
+            429,
+            325
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "woman",
+          "bbox_xyxy": [
+            419.5199890136719,
+            48.50299835205078,
+            511.03997802734375,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            408,
+            21,
+            522,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            239.0399932861328,
+            44.446998596191406,
+            324.79998779296875,
+            273.9490051269531
+          ],
+          "crop_xyxy": [
+            228,
+            16,
+            335,
+            301
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            496.3199768066406,
+            32.27899932861328,
+            632.6400146484375,
+            303.0169982910156
+          ],
+          "crop_xyxy": [
+            479,
+            0,
+            640,
+            335
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0803,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.1038,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6022,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0206,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            16.959999084472656,
+            37.01100158691406,
+            139.83999633789062,
+            288.1449890136719
+          ],
+          "crop_xyxy": [
+            2,
+            6,
+            154,
+            318
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            132.8000030517578,
+            41.06700134277344,
+            239.0399932861328,
+            295.2430114746094
+          ],
+          "crop_xyxy": [
+            120,
+            10,
+            251,
+            325
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "man",
+          "bbox_xyxy": [
+            326.7200012207031,
+            42.75699996948242,
+            431.03997802734375,
+            297.27099609375
+          ],
+          "crop_xyxy": [
+            314,
+            12,
+            443,
+            327
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.239990234375,
+            48.50299835205078,
+            512.3200073242188,
+            275.6390075683594
+          ],
+          "crop_xyxy": [
+            406,
+            21,
+            523,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 19,
+          "label": "woman",
+          "bbox_xyxy": [
+            241.59999084472656,
+            46.474998474121094,
+            323.5199890136719,
+            274.625
+          ],
+          "crop_xyxy": [
+            231,
+            19,
+            333,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            494.3999938964844,
+            33.292999267578125,
+            636.47998046875,
+            302.34100341796875
+          ],
+          "crop_xyxy": [
+            477,
+            1,
+            640,
+            334
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1049,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.6536,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0841,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.1157,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            12.479999542236328,
+            37.01100158691406,
+            137.27999877929688,
+            286.11700439453125
+          ],
+          "crop_xyxy": [
+            0,
+            7,
+            152,
+            316
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            322.239990234375,
+            44.78499984741211,
+            418.8800048828125,
+            298.62298583984375
+          ],
+          "crop_xyxy": [
+            310,
+            14,
+            430,
+            329
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 16,
+          "label": "man",
+          "bbox_xyxy": [
+            131.52000427246094,
+            41.74300003051758,
+            230.0800018310547,
+            280.708984375
+          ],
+          "crop_xyxy": [
+            119,
+            13,
+            241,
+            309
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            419.5199890136719,
+            47.48899841308594,
+            511.67999267578125,
+            277.3290100097656
+          ],
+          "crop_xyxy": [
+            408,
+            19,
+            522,
+            304
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 19,
+          "label": "woman",
+          "bbox_xyxy": [
+            240.95999145507812,
+            45.46099853515625,
+            322.8800048828125,
+            274.9630126953125
+          ],
+          "crop_xyxy": [
+            231,
+            17,
+            332,
+            302
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "count_estimate": 6,
+      "n_person_face_boxes": 6,
+      "crops": [
+        {
+          "od_index": 12,
+          "label": "man",
+          "bbox_xyxy": [
+            495.67999267578125,
+            33.292999267578125,
+            637.760009765625,
+            301.6650085449219
+          ],
+          "crop_xyxy": [
+            478,
+            1,
+            640,
+            333
+          ],
+          "n_faces_in_crop": 1,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.1117,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0074,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.5862,
+              "hit": true
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0443,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.1059,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 13,
+          "label": "man",
+          "bbox_xyxy": [
+            131.52000427246094,
+            35.32099914550781,
+            264.6399841308594,
+            301.3269958496094
+          ],
+          "crop_xyxy": [
+            115,
+            3,
+            280,
+            333
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 14,
+          "label": "man",
+          "bbox_xyxy": [
+            13.119999885559082,
+            36.67300033569336,
+            136.63999938964844,
+            283.7510070800781
+          ],
+          "crop_xyxy": [
+            0,
+            7,
+            151,
+            313
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 15,
+          "label": "man",
+          "bbox_xyxy": [
+            321.6000061035156,
+            46.474998474121094,
+            420.79998779296875,
+            297.9469909667969
+          ],
+          "crop_xyxy": [
+            309,
+            16,
+            432,
+            328
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 17,
+          "label": "woman",
+          "bbox_xyxy": [
+            418.8800048828125,
+            48.165000915527344,
+            510.3999938964844,
+            274.2869873046875
+          ],
+          "crop_xyxy": [
+            407,
+            21,
+            521,
+            301
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        },
+        {
+          "od_index": 18,
+          "label": "woman",
+          "bbox_xyxy": [
+            240.3199920654297,
+            46.137001037597656,
+            326.0799865722656,
+            279.69500732421875
+          ],
+          "crop_xyxy": [
+            230,
+            18,
+            336,
+            307
+          ],
+          "n_faces_in_crop": 0,
+          "per_target": [
+            {
+              "target": "Barry",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Cheryl",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Evan",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Michelle",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Mike",
+              "max_sim": 0.0,
+              "hit": false
+            },
+            {
+              "target": "Steve",
+              "max_sim": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "mode": "overlap",
+  "gt_md": "sample/panel_ground_truth.md",
+  "results_dir": "sample/eval_out",
+  "per_target": [
+    {
+      "image": "606c3085101e043d7b8e339430aa46af.png",
+      "person": "Barry",
+      "n_segments": 261,
+      "gt_intervals": 30,
+      "tp": 21,
+      "fp": 11,
+      "fn": 219,
+      "tn": 10,
+      "precision": 0.6562,
+      "recall": 0.0875,
+      "f1": 0.1544,
+      "accuracy": 0.1188
+    },
+    {
+      "image": "e60f637c434d479e7a1d5db6b41da16d.png",
+      "person": "Cheryl",
+      "error": "missing sample/eval_out/result_e60f637c434d479e7a1d5db6b41da16d.json"
+    },
+    {
+      "image": "bd2d0c650fd58143fc6c4681071e5fed.png",
+      "person": "Evan",
+      "n_segments": 261,
+      "gt_intervals": 30,
+      "tp": 86,
+      "fp": 2,
+      "fn": 155,
+      "tn": 18,
+      "precision": 0.9773,
+      "recall": 0.3568,
+      "f1": 0.5228,
+      "accuracy": 0.3985
+    },
+    {
+      "image": "f120b159edc5b4f1b902226c35175cad.png",
+      "person": "Michelle",
+      "n_segments": 261,
+      "gt_intervals": 28,
+      "tp": 1,
+      "fp": 0,
+      "fn": 238,
+      "tn": 22,
+      "precision": 1.0,
+      "recall": 0.0042,
+      "f1": 0.0083,
+      "accuracy": 0.0881
+    },
+    {
+      "image": "e4f6a609bb4351085fde18a95a7d16a3.png",
+      "person": "Mike",
+      "n_segments": 261,
+      "gt_intervals": 41,
+      "tp": 1,
+      "fp": 0,
+      "fn": 239,
+      "tn": 21,
+      "precision": 1.0,
+      "recall": 0.0042,
+      "f1": 0.0083,
+      "accuracy": 0.0843
+    },
+    {
+      "image": "9f0d174159c8e510914ab4996f1fd260.png",
+      "person": "Steve",
+      "error": "missing sample/eval_out/result_9f0d174159c8e510914ab4996f1fd260.json"
+    }
+  ],
+  "macro_avg_over_targets": {
+    "precision": 0.9084,
+    "recall": 0.1132,
+    "f1": 0.1734
+  },
+  "pooled_all_segments": {
+    "tp": 109,
+    "fp": 13,
+    "fn": 851,
+    "tn": 71,
+    "precision": 0.8934,
+    "recall": 0.1135,
+    "f1": 0.2015,
+    "accuracy": 0.1724
+  }
+}

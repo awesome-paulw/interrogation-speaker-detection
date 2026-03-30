@@ -1,0 +1,37 @@
+[
+  {
+    "image": "606c3085101e043d7b8e339430aa46af.png",
+    "skipped": true,
+    "reason": "no_embedding"
+  },
+  {
+    "image": "9f0d174159c8e510914ab4996f1fd260.png",
+    "skipped": true,
+    "reason": "no_embedding"
+  },
+  {
+    "image": "bd2d0c650fd58143fc6c4681071e5fed.png",
+    "skipped": true,
+    "reason": "no_embedding"
+  },
+  {
+    "image": "e4f6a609bb4351085fde18a95a7d16a3.png",
+    "skipped": true,
+    "reason": "no_embedding"
+  },
+  {
+    "image": "e60f637c434d479e7a1d5db6b41da16d.png",
+    "skipped": true,
+    "reason": "no_embedding"
+  },
+  {
+    "segments_total": 21,
+    "target_found_segments": 1,
+    "segment_hit_rate": 0.047619047619047616,
+    "speaking_when_found": 1,
+    "speaking_rate_among_hits": 1.0,
+    "mean_similarity_when_found": 0.944,
+    "image": "f120b159edc5b4f1b902226c35175cad.png",
+    "skipped": false
+  }
+]

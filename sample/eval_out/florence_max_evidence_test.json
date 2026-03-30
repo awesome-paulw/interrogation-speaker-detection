@@ -1,0 +1,451 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "duration_sec": 1251.5833333333333,
+  "pipeline": "scene_cv_then_vlm",
+  "backend": "florence2",
+  "model": "microsoft/Florence-2-base",
+  "samples_per_scene": 2,
+  "n_scenes": 2,
+  "n_vlm_calls": 4,
+  "scene_detection": {
+    "method": "hsv_histogram_correl",
+    "stride_frames": 12,
+    "correl_cut_below": 0.45,
+    "min_scene_sec": 2.0,
+    "fps": 24.0,
+    "total_frames": 30038,
+    "duration_sec": 1251.5833333333333,
+    "n_correlation_samples": 2503,
+    "correlation_min": -0.0023079002829566146,
+    "correlation_max": 0.999996585881829,
+    "correlation_mean": 0.985254735444301,
+    "source": "opencv_histogram"
+  },
+  "scenes": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.0,
+      "duration_sec": 1.0,
+      "start_frame": 0,
+      "end_frame": 24
+    },
+    {
+      "start_sec": 1.0,
+      "end_sec": 21.0,
+      "duration_sec": 20.0,
+      "start_frame": 24,
+      "end_frame": 504
+    }
+  ],
+  "buckets": [
+    {
+      "index": 0,
+      "scene_index": 0,
+      "sample_in_scene": 0,
+      "segment_start_sec": 0.0,
+      "segment_end_sec": 1.0,
+      "t_sample": 0.05,
+      "semantic": {
+        "scene": "The image is a black square with a white border. It appears to be a simple, minimalist design with no other elements in the image. The background is completely black, making it stand out and creating a stark contrast between the two colors. The image is in black and white, with no color or shading. The overall shape of the image is simple and minimalistic.",
+        "visibility": "fair",
+        "people": [],
+        "count_estimate": null,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  0.3199999928474426,
+                  0.16899999976158142,
+                  639.0399780273438,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "picture frame"
+              ]
+            }
+          },
+          "dense_region_caption": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image is a black square with a white border. It appears to be a simple, minimalist design with no other elements in the image. The background is completely black, making it stand out and creating a stark contrast between the two colors. The image is in black and white, with no color or shading. The overall shape of the image is simple and minimalistic.</s>",
+            "OD": "</s><s>picture frame<loc_0><loc_0><loc_998><loc_998></s>",
+            "DENSE_REGION_CAPTION": "</s><s>No object detected.</s>"
+          },
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "scene_index": 0,
+      "sample_in_scene": 1,
+      "segment_start_sec": 0.0,
+      "segment_end_sec": 1.0,
+      "t_sample": 0.95,
+      "semantic": {
+        "scene": "The image shows a man sitting at a desk with a laptop in front of him. He is wearing a blue shirt and a gray blazer. He has a beard and is looking directly at the camera with a serious expression on his face. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "person",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              87.36000061035156,
+              16.05500030517578,
+              392.0,
+              337.4930114746094
+            ]
+          }
+        ],
+        "count_estimate": 1,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  205.1199951171875,
+                  24.16699981689453,
+                  300.47998046875,
+                  146.5229949951172
+                ],
+                [
+                  278.0799865722656,
+                  196.88499450683594,
+                  576.9599609375,
+                  337.4930114746094
+                ],
+                [
+                  87.36000061035156,
+                  16.05500030517578,
+                  392.0,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "human face",
+                "laptop",
+                "person"
+              ]
+            }
+          },
+          "dense_region_caption": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  88.63999938964844,
+                  9.295000076293945,
+                  384.3199768066406,
+                  337.4930114746094
+                ],
+                [
+                  280.0,
+                  197.56100463867188,
+                  575.0399780273438,
+                  337.4930114746094
+                ],
+                [
+                  0.3199999928474426,
+                  218.51699829101562,
+                  105.27999877929688,
+                  337.4930114746094
+                ],
+                [
+                  205.75999450683594,
+                  23.82900047302246,
+                  299.1999816894531,
+                  146.86099243164062
+                ],
+                [
+                  594.8800048828125,
+                  212.43299865722656,
+                  639.0399780273438,
+                  286.7929992675781
+                ],
+                [
+                  602.5599975585938,
+                  285.4410095214844,
+                  639.0399780273438,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "man in gray blazer with blue lanyard at desk with laptop",
+                "black laptop screen with blue light shining on it",
+                "chair",
+                "human face",
+                "chair",
+                "coffee cup"
+              ]
+            }
+          }
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a man sitting at a desk with a laptop in front of him. He is wearing a blue shirt and a gray blazer. He has a beard and is looking directly at the camera with a serious expression on his face. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall.</s>",
+            "OD": "</s><s>human face<loc_320><loc_71><loc_469><loc_433>laptop<loc_434><loc_582><loc_901><loc_998>person<loc_136><loc_47><loc_612><loc_998></s>",
+            "DENSE_REGION_CAPTION": "</s><s>man in gray blazer with blue lanyard at desk with laptop<loc_138><loc_27><loc_600><loc_998>black laptop screen with blue light shining on it<loc_437><loc_584><loc_898><loc_998>chair<loc_0><loc_646><loc_164><loc_998>human face<loc_321><loc_70><loc_467><loc_434>chair<loc_929><loc_628><loc_998><loc_848>coffee cup<loc_941><loc_844><loc_998><loc_998></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "scene_index": 1,
+      "sample_in_scene": 0,
+      "segment_start_sec": 1.0,
+      "segment_end_sec": 21.0,
+      "t_sample": 2.0,
+      "semantic": {
+        "scene": "The image shows a man sitting at a desk with a laptop in front of him. He is wearing a grey blazer and a blue shirt. He has a beard and is looking directly at the camera with a serious expression on his face. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall. The man appears to be in a conference room or meeting room.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              84.79999542236328,
+              19.434999465942383,
+              400.3199768066406,
+              337.4930114746094
+            ]
+          }
+        ],
+        "count_estimate": 1,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  203.1999969482422,
+                  22.476999282836914,
+                  299.1999816894531,
+                  143.81900024414062
+                ],
+                [
+                  274.8800048828125,
+                  196.5469970703125,
+                  577.5999755859375,
+                  337.4930114746094
+                ],
+                [
+                  84.79999542236328,
+                  19.434999465942383,
+                  400.3199768066406,
+                  337.4930114746094
+                ],
+                [
+                  93.1199951171875,
+                  118.13099670410156,
+                  381.7599792480469,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "human face",
+                "laptop",
+                "man",
+                "suit"
+              ]
+            }
+          },
+          "dense_region_caption": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  83.5199966430664,
+                  18.42099952697754,
+                  399.03997802734375,
+                  337.4930114746094
+                ],
+                [
+                  91.83999633789062,
+                  118.46900177001953,
+                  381.1199951171875,
+                  337.4930114746094
+                ],
+                [
+                  275.5199890136719,
+                  196.88499450683594,
+                  576.9599609375,
+                  337.4930114746094
+                ],
+                [
+                  203.1999969482422,
+                  22.815000534057617,
+                  298.55999755859375,
+                  143.4810028076172
+                ]
+              ],
+              "labels": [
+                "Steve Wyoming video call with laptop",
+                "man in gray blazer with laptop in office setting",
+                "black laptop screen with person's hand on keyboard",
+                "human face"
+              ]
+            }
+          }
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a man sitting at a desk with a laptop in front of him. He is wearing a grey blazer and a blue shirt. He has a beard and is looking directly at the camera with a serious expression on his face. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall. The man appears to be in a conference room or meeting room.</s>",
+            "OD": "</s><s>human face<loc_317><loc_66><loc_467><loc_425>laptop<loc_429><loc_581><loc_902><loc_998>man<loc_132><loc_57><loc_625><loc_998>suit<loc_145><loc_349><loc_596><loc_998></s>",
+            "DENSE_REGION_CAPTION": "</s><s>Steve Wyoming video call with laptop<loc_130><loc_54><loc_623><loc_998>man in gray blazer with laptop in office setting<loc_143><loc_350><loc_595><loc_998>black laptop screen with person's hand on keyboard<loc_430><loc_582><loc_901><loc_998>human face<loc_317><loc_67><loc_466><loc_424></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "scene_index": 1,
+      "sample_in_scene": 1,
+      "segment_start_sec": 1.0,
+      "segment_end_sec": 21.0,
+      "t_sample": 20.0,
+      "semantic": {
+        "scene": "The image shows a middle-aged man sitting at a desk with a laptop in front of him. He is wearing a grey blazer and a blue shirt. He has a beard and is looking directly at the camera with a serious expression. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              84.79999542236328,
+              20.78700065612793,
+              402.8800048828125,
+              337.4930114746094
+            ]
+          }
+        ],
+        "count_estimate": 1,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  206.39999389648438,
+                  24.843000411987305,
+                  302.3999938964844,
+                  143.14300537109375
+                ],
+                [
+                  273.6000061035156,
+                  196.5469970703125,
+                  576.9599609375,
+                  337.4930114746094
+                ],
+                [
+                  84.79999542236328,
+                  20.78700065612793,
+                  402.8800048828125,
+                  337.4930114746094
+                ],
+                [
+                  93.1199951171875,
+                  117.11699676513672,
+                  381.1199951171875,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "human face",
+                "laptop",
+                "man",
+                "suit"
+              ]
+            }
+          },
+          "dense_region_caption": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  87.36000061035156,
+                  16.39299964904785,
+                  396.47998046875,
+                  337.4930114746094
+                ],
+                [
+                  94.4000015258789,
+                  117.11699676513672,
+                  381.1199951171875,
+                  337.4930114746094
+                ],
+                [
+                  275.5199890136719,
+                  196.88499450683594,
+                  576.9599609375,
+                  337.4930114746094
+                ],
+                [
+                  207.67999267578125,
+                  25.180999755859375,
+                  301.1199951171875,
+                  143.14300537109375
+                ]
+              ],
+              "labels": [
+                "man in gray blazer with blue shirt and laptop",
+                "man in blue shirt with laptop in office",
+                "black laptop screen with blue logo",
+                "human face"
+              ]
+            }
+          }
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a middle-aged man sitting at a desk with a laptop in front of him. He is wearing a grey blazer and a blue shirt. He has a beard and is looking directly at the camera with a serious expression. On the desk, there is a blue water bottle and a white mug. The background is a plain white wall.</s>",
+            "OD": "</s><s>human face<loc_322><loc_73><loc_472><loc_423>laptop<loc_427><loc_581><loc_901><loc_998>man<loc_132><loc_61><loc_629><loc_998>suit<loc_145><loc_346><loc_595><loc_998></s>",
+            "DENSE_REGION_CAPTION": "</s><s>man in gray blazer with blue shirt and laptop<loc_136><loc_48><loc_619><loc_998>man in blue shirt with laptop in office<loc_147><loc_346><loc_595><loc_998>black laptop screen with blue logo<loc_430><loc_582><loc_901><loc_998>human face<loc_324><loc_74><loc_470><loc_423></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    }
+  ]
+}

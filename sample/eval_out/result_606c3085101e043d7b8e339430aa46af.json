@@ -1,0 +1,2366 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "target_image": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/606c3085101e043d7b8e339430aa46af.png",
+  "whisper_model": "large-v3",
+  "metrics": {
+    "segments_total": 261,
+    "target_found_segments": 32,
+    "segment_hit_rate": 0.12260536398467432,
+    "speaking_when_found": 13,
+    "speaking_rate_among_hits": 0.40625,
+    "mean_similarity_when_found": 0.7225,
+    "image": "606c3085101e043d7b8e339430aa46af.png",
+    "skipped": false
+  },
+  "segments": [
+    {
+      "start": 0.29,
+      "end": 4.015,
+      "text": " Did you know one in five small businesses will suffer a cyber breach this year?",
+      "target_found": true,
+      "similarity": 0.932,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 4.776,
+      "end": 8.161,
+      "text": "Eighty-one percent of all breaches happen to small and medium-sized businesses.",
+      "target_found": true,
+      "similarity": 0.901,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 8.982,
+      "end": 12.487,
+      "text": "Ninety-seven percent of breaches could have been prevented with today's technology.",
+      "target_found": true,
+      "similarity": 0.915,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 13.629,
+      "end": 18.315,
+      "text": "I've recruited some of my friends to talk about 15 things that could help prevent a cyber attack in your business.",
+      "target_found": true,
+      "similarity": 0.81,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 19.237,
+      "end": 19.837,
+      "text": "Let's get started.",
+      "target_found": true,
+      "similarity": 0.917,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 20.999,
+      "end": 23.543,
+      "text": "Hi, I'm Steve Hendrickson, CMIT Solutions of Wyoming.",
+      "target_found": true,
+      "similarity": 0.824,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 24.183,
+      "end": 25.866,
+      "text": "Welcome to your panel.",
+      "target_found": true,
+      "similarity": 0.813,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 25.886,
+      "end": 28.85,
+      "text": "Hi, I'm Barry Herring with CMIT Solutions of San Charles and Chesterfield.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 29.154,
+      "end": 33.839,
+      "text": " Hi, I'm Michelle Herring with CMIT Solutions of St. Charles and Chesterfield.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 33.859,
+      "end": 37.022,
+      "text": "Mike Sabatoff, CMIT Solutions of Central Orlando.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 37.042,
+      "end": 40.405,
+      "text": "Hi, I'm Cheryl Nealon of CMIT Solutions of Monroe.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 40.425,
+      "end": 43.709,
+      "text": "Evan Stein, CMIT Solutions of Wall Street and Grand Central.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 43.849,
+      "end": 48.113,
+      "text": "Steve Kiner, CEO of CMIT Solutions of Brooklyn North.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 48.874,
+      "end": 50.916,
+      "text": "Why would a company need a security assessment?",
+      "target_found": true,
+      "similarity": 0.707,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 52.497,
+      "end": 55.54,
+      "text": "Well, there's lots of reasons why a security assessment might be a good idea.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 55.781,
+      "end": 57.202,
+      "text": "It's almost always a good idea.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 57.506,
+      "end": 59.669,
+      "text": " Sometimes there's compliance requirements.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 60.189,
+      "end": 64.034,
+      "text": "They need to meet certain standards like HIPAA or New York State's DFS.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 65.095,
+      "end": 72.584,
+      "text": "Sometimes it's just to improve insurance rates because there might be gaps that you could close and get better insurance.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 73.244,
+      "end": 77.63,
+      "text": "But across the board, it's always a good idea to know where your vulnerabilities are.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 77.69,
+      "end": 84.818,
+      "text": "So you do a security assessment, you can see where you are vulnerable to data breaches,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 85.026,
+      "end": 92.276,
+      "text": " or other types of attacks against your IT, and then therefore make good business decisions on how to close those.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 92.296,
+      "end": 104.915,
+      "text": "Right, and another thing is that a lot of times you might react to something you think is serious when there's actually a much more serious thing in there, and you don't know unless you do a structured assessment where your risks actually lie.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 105.776,
+      "end": 110.463,
+      "text": "Because security is an ever-changing landscape, we recommend that companies do a security assessment once a year.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 111.364,
+      "end": 112.786,
+      "text": "And then there are certain...",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 113.058,
+      "end": 115.122,
+      "text": " regulations on certain business levels too.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 116.104,
+      "end": 119.049,
+      "text": "Why is spam an issue for businesses?",
+      "target_found": true,
+      "similarity": 0.784,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 119.75,
+      "end": 134.578,
+      "text": "So most attacks, most infiltrations that cause breaches are actually the result of an end user making a mistake and something like 95% of those mistakes",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 134.722,
+      "end": 138.026,
+      "text": " are the result of someone acting on an email they receive, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 138.046,
+      "end": 145.376,
+      "text": "An email that looks like it's from somebody you know, or it's from your bank, or it's downloading something cool and exciting.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 146.137,
+      "end": 151.483,
+      "text": "The more of those attacks that you can block via a spam blocker, the more you're secure on your network.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 152.885,
+      "end": 154.647,
+      "text": "And increasing productivity, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 154.728,
+      "end": 161.596,
+      "text": "If somebody gets 300 emails a day and 250 of them are spam, they could be spending 30 minutes a day just cleaning those up.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 161.636,
+      "end": 162.898,
+      "text": "I'm sure that'll add up to...",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 163.906,
+      "end": 193.362,
+      "text": " hundred dollars a year tell me a little bit about why passwords are still so important or maybe they're not important at all so the best password policy is to not use password as your password or or one two three four five or your dog's name right passwords are passwords are still completely valid and i don't think anyone would disagree with me there's other things you need to add to it but you need a strong password policy you need complexity rules like",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 193.57,
+      "end": 201.366,
+      "text": " Eight characters long, mix of lowercase and uppercase and a number, special character.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 202.027,
+      "end": 205.695,
+      "text": "You should change your password every 30 days or every 60 days.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 205.815,
+      "end": 211.346,
+      "text": "And please don't use the same password for every service you have.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 212.162,
+      "end": 216.326,
+      "text": " And don't tape your passwords to your keyboard or your monitor.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 216.346,
+      "end": 220.21,
+      "text": "Write it on a piece of paper next to either of those things.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 220.23,
+      "end": 221.211,
+      "text": "I need to go back to the office.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 222.252,
+      "end": 223.113,
+      "text": "I need to.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 223.473,
+      "end": 227.997,
+      "text": "I recommend all my clients use something that I use, which is like LastPass.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 228.778,
+      "end": 233.623,
+      "text": "And now I use very complex passwords, and I don't ever have to remember them.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 233.903,
+      "end": 236.926,
+      "text": "And they're not taped to my keyboard.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 236.946,
+      "end": 239.649,
+      "text": "And it has the password generated built in, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 239.669,
+      "end": 240.61,
+      "text": "So it does all that for you.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 240.63,
+      "end": 241.01,
+      "text": "Right.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 241.218,
+      "end": 243.8,
+      "text": " And it can put the rules in and it generates it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 243.821,
+      "end": 249.226,
+      "text": "Plus, but more important, I think, even than that, is that on some respects, passwords are passe.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 250.367,
+      "end": 254.471,
+      "text": "You should have two-factor authentication whenever something is really important to you.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 254.491,
+      "end": 259.235,
+      "text": "And that means that you're not solely relying on your password for protection.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 259.736,
+      "end": 266.583,
+      "text": "Isn't that something that you have, like a text that's going to your phone or an email or someone's actually calling you to verify?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 266.623,
+      "end": 268.765,
+      "text": "That way, you're really protected.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 268.785,
+      "end": 270.226,
+      "text": "Someone in the Ukraine can't.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 270.37,
+      "end": 272.473,
+      "text": " You know, just guess your password and get into your system.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 272.793,
+      "end": 279.682,
+      "text": "And if I'm correct, the password manager, like LastPass, gives that to you for all your passwords?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 279.702,
+      "end": 279.882,
+      "text": "Yes, yes.",
+      "target_found": true,
+      "similarity": 0.658,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 279.902,
+      "end": 282.545,
+      "text": "Is it important for companies to have security awareness training?",
+      "target_found": true,
+      "similarity": 0.727,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 283.467,
+      "end": 287.191,
+      "text": "So that is the number one place of failure, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 287.211,
+      "end": 292.498,
+      "text": "That is where users are, they want to do right, but it's very easy to trick.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 292.834,
+      "end": 293.475,
+      "text": " an average person.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 293.615,
+      "end": 295.138,
+      "text": "I've been caught.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 295.238,
+      "end": 298.162,
+      "text": "I've clicked the thing you shouldn't click because they're smart.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 298.182,
+      "end": 299.204,
+      "text": "Criminals are smart out there.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 299.705,
+      "end": 300.887,
+      "text": "And it's hard to always catch them.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 301.207,
+      "end": 314.849,
+      "text": "So it's continual training and showing people that you can be vulnerable and teaching them how to assess things so they're not clicking things they shouldn't be clicking and who to reach out to to call if they're not sure and what to do.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 315.59,
+      "end": 320.818,
+      "text": "That's going to stop 95% of the threats that you have coming in the door.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 321.41,
+      "end": 337.311,
+      "text": " And a lot of time perception is, well, we have all this expensive security features that we built in the firewalls and with the antivirus and this and that, and people fall into thinking, well, I'm all protected, so I can do whatever, nothing's going to happen.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 338.052,
+      "end": 348.946,
+      "text": "And they forget that simple things, they're leaving paper on the desk that shouldn't be there with the information that shouldn't be on there, or they accidentally sending an email to somebody that shouldn't be sent.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 350.242,
+      "end": 354.067,
+      "text": " The human element is always the first line of defense.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 354.247,
+      "end": 362.177,
+      "text": "When you walk into CIA or DOD offices, you expect them to be trained on all the security stuff.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 362.197,
+      "end": 363.138,
+      "text": "Well, it's the same here.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 363.238,
+      "end": 370.326,
+      "text": "It might not require the same amount of protection, but if there's something worth protecting here, people should be trained.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 370.787,
+      "end": 373.63,
+      "text": "It's the first line of defense.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 373.65,
+      "end": 379.858,
+      "text": "I've heard that antivirus is kind of dead, and there's this new antivirus endpoint detect and respond product.",
+      "target_found": true,
+      "similarity": 0.667,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 380.322,
+      "end": 381.483,
+      "text": " Tell me a little bit more about that.",
+      "target_found": true,
+      "similarity": 0.673,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 382.044,
+      "end": 399.641,
+      "text": "Well, the antivirus, the historical antivirus has worked on people getting a virus, detecting what it is and using a signature to identify it and then pushing that down to remove it and detect it from the next person who gets it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 399.721,
+      "end": 402.864,
+      "text": "So it always relies on a successful attack.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 403.865,
+      "end": 409.33,
+      "text": "Now where companies have come up with heuristic, machine learning,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 409.666,
+      "end": 419.259,
+      "text": " prediction policies so that they can guess that something looks very suspicious and quarantine it before it's even known to have attacked anybody.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 421.182,
+      "end": 422.604,
+      "text": "Trying to get ahead of the game.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 422.624,
+      "end": 429.573,
+      "text": "Instead of us always having to chase the bad guys, maybe predicting without specifically knowing what the bad guys are going for next.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 429.593,
+      "end": 430.434,
+      "text": "Cat and mouse.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 430.455,
+      "end": 431.436,
+      "text": "Yeah, cat and mouse.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 433.399,
+      "end": 435.922,
+      "text": "The other thing, computer updates.",
+      "target_found": true,
+      "similarity": 0.653,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 436.13,
+      "end": 437.652,
+      "text": " I hear people aren't really doing that.",
+      "target_found": true,
+      "similarity": 0.697,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 437.672,
+      "end": 439.494,
+      "text": "Is that important for a business to do?",
+      "target_found": true,
+      "similarity": 0.76,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 439.714,
+      "end": 439.975,
+      "text": "It is.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 440.055,
+      "end": 443.459,
+      "text": "The software on the computer needs an update.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 443.479,
+      "end": 445.882,
+      "text": "They find holes and critical patches that need to be applied.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 446.523,
+      "end": 454.192,
+      "text": "Microsoft or Ubuntu, whoever's doing the patches, they plug the holes up so the hackers can't find the holes and they can't be exploited.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 454.392,
+      "end": 465.426,
+      "text": "On the flip side of that, too, when somebody out there in the security universe finds a vulnerability in an operating system, they publish it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 465.666,
+      "end": 492.466,
+      "text": " might not be right away but it becomes public knowledge within certain amount of weeks couple weeks maybe so that means not just the good guys know about it the bad guys know about it what they also know is that certain percentage maybe half maybe less of computers out there don't receive security updates they can count on that so they specifically develop the tools to penetrate those vulnerabilities that were found",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 492.866,
+      "end": 497.734,
+      "text": " and they pound, they cast wide net and try to penetrate, however they can.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 497.754,
+      "end": 503.043,
+      "text": "So if you're the one who's not applying those security updates, guess who's gonna get caught?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 504.045,
+      "end": 509.534,
+      "text": "I've heard of this dark web research, and I'm not real sure what that's all about.",
+      "target_found": true,
+      "similarity": 0.692,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 510.796,
+      "end": 511.558,
+      "text": "What is it, Pat?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 511.578,
+      "end": 515.484,
+      "text": "Yeah, the thing about the dark web, Steve, is your password has been compromised.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 516.165,
+      "end": 517.267,
+      "text": "Guaranteed, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 517.287,
+      "end": 518.93,
+      "text": "It could be the password that you used",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 519.074,
+      "end": 526.425,
+      "text": " on your target.com account a couple years ago or your Yahoo email or Home Depot or any number of breaches.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 526.485,
+      "end": 528.047,
+      "text": "And odds are you share that password.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 528.728,
+      "end": 531.252,
+      "text": "You use that same password on multiple sites.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 532.073,
+      "end": 535.899,
+      "text": "That password has been published on what's been called the dark web now.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 536.56,
+      "end": 540.405,
+      "text": "And anybody, the bad guys, the good guys, can get on to do these searches.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 540.866,
+      "end": 544.191,
+      "text": "And they know what one of your past passwords are.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 544.612,
+      "end": 546.014,
+      "text": "They're going to do things with that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 546.034,
+      "end": 548.978,
+      "text": "They're going to use that password to see if you still use it",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 549.122,
+      "end": 552.947,
+      "text": " in other places and they're gonna very easily then compromise those accounts.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 553.368,
+      "end": 558.094,
+      "text": "Or they're gonna send you those threatening emails that say, hey, I know your password.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 558.615,
+      "end": 561.839,
+      "text": "I've installed malware on your computer.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 561.939,
+      "end": 563.822,
+      "text": "I've captured your video camera.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 564.523,
+      "end": 571.252,
+      "text": "None of that is true, but it looks more legitimate because they're sending you a password that you did indeed use in the past.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 571.272,
+      "end": 578.482,
+      "text": "So yeah, it's important to know what passwords have been out there and compromised and published on the dark web so you know to keep your passwords changed.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 578.754,
+      "end": 582.039,
+      "text": " for yourself, for your employees, and for all your business accounts.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 582.88,
+      "end": 584.282,
+      "text": "So how do you do that?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 584.322,
+      "end": 585.144,
+      "text": "Dark web searches.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 585.324,
+      "end": 594.117,
+      "text": "There are companies like CMIT that will do dark web scans on your name, your email address, and other information to see what information is out there.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 594.638,
+      "end": 597.342,
+      "text": "But at the end of the day, the most important thing is to change your password.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 597.362,
+      "end": 598.023,
+      "text": "Change your passwords.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 598.624,
+      "end": 599.525,
+      "text": "Don't use the same ones.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 599.565,
+      "end": 600.707,
+      "text": "Keep them changed.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 600.727,
+      "end": 602.089,
+      "text": "And multi-factor authentication.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 603.731,
+      "end": 608.178,
+      "text": "There's a more advanced security layer out there called SimSOC, or Sim Log Management.",
+      "target_found": true,
+      "similarity": 0.702,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 608.962,
+      "end": 610.704,
+      "text": " Do businesses really need to have that today?",
+      "target_found": true,
+      "similarity": 0.632,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 611.445,
+      "end": 620.835,
+      "text": "Well, basically, you know, and you get a lot of regulations around this, too, that you have to check your logs to see if somebody's done any nefarious activity on your computer.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 620.855,
+      "end": 634.93,
+      "text": "But when you actually look at the logs, and every program and every computer and every major piece of software is generating thousands and thousands of log records per day, if not more than that, and it's pretty much",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 635.298,
+      "end": 637.721,
+      "text": " impossible for a human to just look through that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 637.761,
+      "end": 644.751,
+      "text": "So there are machine learning, AI enhanced ways to look through the logs and pick out the nuggets of things that look like they're malicious.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 646.092,
+      "end": 647.254,
+      "text": "Web gateway security.",
+      "target_found": true,
+      "similarity": 0.672,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 648.055,
+      "end": 648.556,
+      "text": "What is that?",
+      "target_found": true,
+      "similarity": 0.669,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 648.796,
+      "end": 650.158,
+      "text": "Is that DNS filtering?",
+      "target_found": true,
+      "similarity": 0.692,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 650.498,
+      "end": 657.488,
+      "text": "Well, DNS filtering is what used to be referred as a web filtering.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 657.508,
+      "end": 659.25,
+      "text": "Basically, it",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 659.554,
+      "end": 660.936,
+      "text": " And it's still around, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 661.036,
+      "end": 673.71,
+      "text": "When you don't want your employees to go to shopping websites or some political websites or maybe social websites or other types of websites that just wouldn't be appropriate for the workspace.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 674.991,
+      "end": 678.555,
+      "text": "So web filtering would prevent that from happening.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 678.715,
+      "end": 688.466,
+      "text": "Now, DNS filtering also does that, but in addition to that, it also looks out for the non-compromised web",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 689.09,
+      "end": 718.13,
+      "text": " addresses so let's say you got a Trojan on your computer something some software that's there maybe trying to encrypt it well that software needs to contact the mothership to send the encryption key whatever it is that it needs to communicate to them and it uses it uses your firewall using a network infrastructure to get there what DNS filtering does if it sees that something on your network tries to contact",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 718.434,
+      "end": 722.96,
+      "text": " a known malicious website on the internet, it prevents that from happening.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 723.5,
+      "end": 729.288,
+      "text": "So it could prevent cryptovirus attacks and it could prevent some other types of attacks.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 729.308,
+      "end": 731.691,
+      "text": "It's crowdsourcing the bad information.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 731.731,
+      "end": 744.146,
+      "text": "So if I'm unlucky enough to get hit with a crypto and encrypt it first and that gets reported up to one of these DNS filtering services, when Barry's computer gets infected,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 745.282,
+      "end": 753.053,
+      "text": " it reaches out but this DNS filtering service stops that connection first so he doesn't get compromised because I got compromised first and reported the bad.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 753.273,
+      "end": 757.159,
+      "text": "So I understand that phones are also part of the mix.",
+      "target_found": true,
+      "similarity": 0.646,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 757.179,
+      "end": 759.682,
+      "text": "What do we have for mobile device security?",
+      "target_found": true,
+      "similarity": 0.722,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 759.702,
+      "end": 763.828,
+      "text": "So mobile devices are the most common forgotten element, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 764.109,
+      "end": 766.272,
+      "text": "People don't think about all the data they have on their phone.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 766.933,
+      "end": 773.522,
+      "text": "And they spend all this money protecting their computers and then they go out in the street and they drop their phone in a taxi machine, taxi, and they",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 773.826,
+      "end": 779.713,
+      "text": " completely freak out because they suddenly realize all their emails, oh gee, I'm linked to all my online files.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 779.733,
+      "end": 781.655,
+      "text": "I have my banking information.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 781.735,
+      "end": 783.196,
+      "text": "I have everything on that phone.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 783.597,
+      "end": 786.14,
+      "text": "Probably more on my phone than there is on my computer at work.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 787.221,
+      "end": 789.143,
+      "text": "So there are so many simple things you can do.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 789.223,
+      "end": 791.285,
+      "text": "Just first of all, password protected.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 791.826,
+      "end": 797.272,
+      "text": "Use the thumbprint if you've got that available because then nobody can get in it and it does encrypt the phone.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 797.372,
+      "end": 798.994,
+      "text": "That's like the easiest thing to do.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 799.106,
+      "end": 801.188,
+      "text": " But then there's lots of other layers of protection.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 801.269,
+      "end": 806.515,
+      "text": "Multi-factor authentication comes into play that you can put on it from different services.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 806.835,
+      "end": 809.438,
+      "text": "And don't let that be a risk.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 810.319,
+      "end": 814.264,
+      "text": "You leave your phone in the taxi, at least go, oh, crap, I've got to go buy a new phone.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 814.284,
+      "end": 815.445,
+      "text": "But have it end there.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 816.326,
+      "end": 826.738,
+      "text": "And if you're a company that relies on people, instead of you giving out the phone, you're relying on your employees' personal phones, you can do things like add...",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 827.778,
+      "end": 838.957,
+      "text": " what do you call it, mobile device management onto the phone so you can carve out a piece of that for your corporate information if that device gets lost or stolen, you can wipe that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 839.217,
+      "end": 840.679,
+      "text": "And you can enforce policies, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 840.74,
+      "end": 854.322,
+      "text": "Even if you use your employees' devices, if they allow access on their phones to company sensitive information, you can enforce that the phones have the password on them",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 854.754,
+      "end": 862.864,
+      "text": " You can enforce that the phones can have access to certain information, and you do have ability to wipe that out if the phones get lost or stolen.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 863.605,
+      "end": 864.867,
+      "text": "Tell me a little bit about encryption.",
+      "target_found": true,
+      "similarity": 0.679,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 865.107,
+      "end": 866.569,
+      "text": "I know that there's email encryption.",
+      "target_found": true,
+      "similarity": 0.622,
+      "speaking": true,
+      "confidence": "high"
+    },
+    {
+      "start": 867.01,
+      "end": 868.432,
+      "text": "Is there any other type of encryption?",
+      "target_found": true,
+      "similarity": 0.759,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 868.452,
+      "end": 875.08,
+      "text": "You want to encrypt data at rest, in motion, and on your mobile devices if you can.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 875.861,
+      "end": 878.585,
+      "text": "And in motion is like when you're going to websites.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 878.605,
+      "end": 882.61,
+      "text": "That's what the HTTPS and the secure is all about.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 883.106,
+      "end": 888.794,
+      "text": " And on your phones, we talked about you can have it so that it's like a brick to someone who gets it if they don't have your thumbprint.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 889.615,
+      "end": 900.931,
+      "text": "And it's very important for HIPAA medical information, sensitive information on all of the computers that that's encrypted, particularly anything that's going to leave the premises.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 903.074,
+      "end": 911.666,
+      "text": "What I found often is that people jump into, let's just encrypt it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 912.578,
+      "end": 918.164,
+      "text": " Well, the first step was frequently missed, which is take a step back and evaluate.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 918.284,
+      "end": 925.893,
+      "text": "Look at each system that's in use to determine what data that system stores and where each piece of data is.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 926.573,
+      "end": 931.779,
+      "text": "And then once you have it all mapped out, you can determine, well, this type of data has to be protected.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 932.039,
+      "end": 934.883,
+      "text": "So it needs to be encrypted at rest, at transition.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 934.943,
+      "end": 935.824,
+      "text": "It could be in the cloud.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 935.844,
+      "end": 936.905,
+      "text": "It could be in your backups.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 937.365,
+      "end": 941.65,
+      "text": "It could be on your mobile media when you send it to your partner.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 941.954,
+      "end": 944.577,
+      "text": " Now, that other piece of data isn't really that important.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 944.597,
+      "end": 947.279,
+      "text": "It doesn't have to be encrypted, so you can save a little bit on that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 948.08,
+      "end": 955.568,
+      "text": "And the third set of data might be subject to regulation, so it's not just the data that has to be encrypted, but maybe the whole computer has to be encrypted.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 956.088,
+      "end": 966.639,
+      "text": "So that taking a step back and mapping out and figuring out what systems you have in place, what data resides where, that's the most important first step that frequently gets missed.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 966.659,
+      "end": 969.682,
+      "text": "And I assume CMIT has experience in",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 969.794,
+      "end": 971.135,
+      "text": " helping to identify those?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 971.155,
+      "end": 974.198,
+      "text": "That's one of the first things we do when we do security assessment.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 975.179,
+      "end": 977.622,
+      "text": "You can jump in and say, well, is the data encrypted?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 977.642,
+      "end": 979.684,
+      "text": "That's a typical question on the security assessment.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 980.144,
+      "end": 980.765,
+      "text": "Yes or no?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 981.145,
+      "end": 982.907,
+      "text": "Well, I have 20 different kinds of data.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 982.967,
+      "end": 984.809,
+      "text": "Which one would you like me to answer that for?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 985.149,
+      "end": 990.575,
+      "text": "So the first step is you've got to figure out what data they're asking about, and then answer the questions.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 991.215,
+      "end": 992.697,
+      "text": "It could be several sets of answers.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 993.297,
+      "end": 996.721,
+      "text": "And then the management and ownership can decide, well, this is important for us.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 996.761,
+      "end": 997.842,
+      "text": "This we'll take risk on.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 998.562,
+      "end": 1001.024,
+      "text": " One of the most basic layers of security is the firewall.",
+      "target_found": true,
+      "similarity": 0.657,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 1001.705,
+      "end": 1004.868,
+      "text": "Is it really important for a company to have a firewall?",
+      "target_found": true,
+      "similarity": 0.693,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 1004.888,
+      "end": 1005.649,
+      "text": "And what does it do?",
+      "target_found": true,
+      "similarity": 0.665,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 1005.669,
+      "end": 1006.67,
+      "text": "There are two types of firewalls.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1006.73,
+      "end": 1008.852,
+      "text": "There's hardware firewall and there's software firewalls.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1009.793,
+      "end": 1012.936,
+      "text": "With any software, there's a way to be hacked and stuff like that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1012.976,
+      "end": 1015.799,
+      "text": "Most of the times, the recommendation are for hardware.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1015.819,
+      "end": 1018.402,
+      "text": "It's kind of harder to hack into and behind the scenes.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1018.442,
+      "end": 1020.944,
+      "text": "But that allows traffic onto the network.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1020.965,
+      "end": 1026.45,
+      "text": "So if you're getting to and from the network, and it can be scanned for viruses and malware also,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1026.562,
+      "end": 1030.686,
+      "text": " And you can actually get logs, like we were talking about earlier, of who's coming in on your website.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1030.706,
+      "end": 1041.418,
+      "text": "So if you have IP addresses that are appearing from China, but you're not doing any business in China, you can restrict those IP addresses and block them from even hitting your firewall, trying to get into your system.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1041.698,
+      "end": 1045.462,
+      "text": "The last security layer that we need to talk about is backup.",
+      "target_found": true,
+      "similarity": 0.595,
+      "speaking": false,
+      "confidence": "medium"
+    },
+    {
+      "start": 1045.762,
+      "end": 1048.005,
+      "text": "How important is a backup for a company?",
+      "target_found": true,
+      "similarity": 0.585,
+      "speaking": true,
+      "confidence": "medium"
+    },
+    {
+      "start": 1048.225,
+      "end": 1049.446,
+      "text": "There's two major type backups.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1049.466,
+      "end": 1053.01,
+      "text": "There's an image backup, and there's just straight file level backup.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1053.282,
+      "end": 1059.891,
+      "text": " Depending on what the needs of the client or the end user are, most of the time we recommend image backups.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1059.931,
+      "end": 1065.198,
+      "text": "With the image backups, we do the entire operating system along with the files and encrypt it in and back it up.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1065.238,
+      "end": 1074.39,
+      "text": "And in case the server goes down or a PC goes down, we can bring that up virtually and bring it back to a living environment inside of a virtual reality, basically.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1074.41,
+      "end": 1076.293,
+      "text": "It's easy to explain it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1076.313,
+      "end": 1083.122,
+      "text": "File-level backups, you just do the files themselves, the data that we were talking about earlier, and then we can have various points where we, you know,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1083.202,
+      "end": 1087.228,
+      "text": " you missed it from two days ago, we can go back two days ago and get that file back, maybe deleted it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1087.249,
+      "end": 1095.862,
+      "text": "Yeah, but I think, too, what's really important, whatever kind of backup you choose, and those are two different ways of what you're storing to backup, but it's also where you're backing up.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1095.882,
+      "end": 1098.547,
+      "text": "You backup both a local copy and into the cloud.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1099.208,
+      "end": 1105.177,
+      "text": "The local copy, then if something is just wrong with the device, the server crashed, you still have access, and it's quick and easy.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1105.498,
+      "end": 1110.546,
+      "text": "But something happens to that room, you better have a backup someplace that's not in that room, hence the cloud.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1110.626,
+      "end": 1117.472,
+      "text": " And you have to know where the backup is, know how to recover it, and test that recovery once a month at least.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1117.552,
+      "end": 1123.698,
+      "text": "Because you don't know how many times I've walked into a prospective new client who believed they had a very good backup.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1123.718,
+      "end": 1128.262,
+      "text": "Their IT company told them they had a good backup, and it was not being backed up.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1128.283,
+      "end": 1130.445,
+      "text": "So when they tried to recover it, they could not recover it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1130.545,
+      "end": 1132.767,
+      "text": "So you need to test and make sure that you can do that.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1132.787,
+      "end": 1138.172,
+      "text": "And there's two factors that you want to, two numbers you want to know, two bits of information you want to know with every backup.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1139.053,
+      "end": 1140.594,
+      "text": "When you do have to recover,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1140.834,
+      "end": 1142.096,
+      "text": " What's your recovery point?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1142.556,
+      "end": 1148.044,
+      "text": "Is it an hour ago or the end of the previous business day or last weekend?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1148.705,
+      "end": 1150.187,
+      "text": "And what is your recovery time?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1150.267,
+      "end": 1156.176,
+      "text": "How long is it going to take you to get back up and operating with that last backup snapshot?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1156.817,
+      "end": 1157.998,
+      "text": "Does that meet your business requirements?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1158.018,
+      "end": 1158.899,
+      "text": "Does it meet your business needs?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1160.702,
+      "end": 1160.902,
+      "text": "All right.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1160.922,
+      "end": 1161.603,
+      "text": "Well, thank you, guys.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1161.623,
+      "end": 1161.944,
+      "text": "I appreciate it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1161.964,
+      "end": 1166.57,
+      "text": "I think we have one more topic we want to discuss, the multi-factor authentication.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1166.59,
+      "end": 1167.972,
+      "text": "Multi-factor authentication, sure.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1168.132,
+      "end": 1169.234,
+      "text": "Let's talk about that later.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1169.41,
+      "end": 1186.194,
+      "text": " Yeah, so that's another, it's, you hear it on the news, and I hear people talking about it, and I hear people asking, well, this is going to be a lot of headache for me now, I have to, besides logging in, I have to get the text, I have to plug it into the website, it's just too much hassle, I'm not going to do it.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1186.594,
+      "end": 1188.697,
+      "text": "And besides, I don't see how it's going to help us, right?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1188.717,
+      "end": 1194.065,
+      "text": "If my username and my password, if I have two passwords, how is it better than one password?",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1194.866,
+      "end": 1197.97,
+      "text": "So, the easiest way to think about it is, uh,",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1198.562,
+      "end": 1213.885,
+      "text": " If somehow your password gets compromised, and your email gets compromised, so somebody, somewhere, somehow learns your username and your password, if they do that, and if you do have two-factor authentication in place, they still are not able to get into your account.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1214.506,
+      "end": 1225.362,
+      "text": "So, because that second password is only good for 15 seconds at a time, so even if they know your third password, 15 seconds later, it's no good.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1226.103,
+      "end": 1227.145,
+      "text": "So that's how it protects you.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1227.385,
+      "end": 1228.146,
+      "text": "Even though",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1230.082,
+      "end": 1234.067,
+      "text": " somehow they learned your username and password, they can't get in.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1234.087,
+      "end": 1236.551,
+      "text": "That's a no-brainer.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1237.512,
+      "end": 1238.093,
+      "text": "All right.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1238.113,
+      "end": 1238.894,
+      "text": "Well, thank you guys.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1238.914,
+      "end": 1239.715,
+      "text": "I appreciate your time.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1240.176,
+      "end": 1248.927,
+      "text": "And I'm assuming anybody has any further questions, they can contact their local CMIT office and have all these wonderful discussions.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1248.947,
+      "end": 1249.628,
+      "text": "We're here to help.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1250.449,
+      "end": 1250.93,
+      "text": "Thanks, Dave.",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    }
+  ]
+}

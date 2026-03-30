@@ -1,0 +1,438 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "florence_json": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/florence_full_20min_evidence.json",
+  "n_sixface_frames": 13,
+  "face_model": "buffalo_s",
+  "det_thresh": 0.2,
+  "det_size": 640,
+  "sim_threshold": 0.45,
+  "per_person_summary": [
+    {
+      "person": "Barry",
+      "hits_at_threshold": 0,
+      "n_frames": 13,
+      "hit_rate": 0.0,
+      "max_sim_over_all_frames": 0.1167,
+      "mean_max_sim": 0.038
+    },
+    {
+      "person": "Cheryl",
+      "hits_at_threshold": 0,
+      "n_frames": 13,
+      "hit_rate": 0.0,
+      "max_sim_over_all_frames": 0.086,
+      "mean_max_sim": 0.003
+    },
+    {
+      "person": "Evan",
+      "hits_at_threshold": 4,
+      "n_frames": 13,
+      "hit_rate": 0.3077,
+      "max_sim_over_all_frames": 0.6533,
+      "mean_max_sim": 0.1941
+    },
+    {
+      "person": "Michelle",
+      "hits_at_threshold": 0,
+      "n_frames": 13,
+      "hit_rate": 0.0,
+      "max_sim_over_all_frames": 0.0849,
+      "mean_max_sim": 0.0186
+    },
+    {
+      "person": "Mike",
+      "hits_at_threshold": 0,
+      "n_frames": 13,
+      "hit_rate": 0.0,
+      "max_sim_over_all_frames": 0.0479,
+      "mean_max_sim": 0.0015
+    },
+    {
+      "person": "Steve",
+      "hits_at_threshold": 1,
+      "n_frames": 13,
+      "hit_rate": 0.0769,
+      "max_sim_over_all_frames": 0.5486,
+      "mean_max_sim": 0.0888
+    }
+  ],
+  "per_frame": [
+    {
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "n_faces": 1,
+      "Barry": {
+        "max_sim": 0.0804,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": -0.0747,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0719,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0446,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0453,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.5486,
+        "hit": true
+      }
+    },
+    {
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "n_faces": 2,
+      "Barry": {
+        "max_sim": 0.1063,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0184,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.5798,
+        "hit": true
+      },
+      "Michelle": {
+        "max_sim": 0.0788,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0479,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.3668,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "n_faces": 1,
+      "Barry": {
+        "max_sim": 0.0897,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.086,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.6242,
+        "hit": true
+      },
+      "Michelle": {
+        "max_sim": 0.0119,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": -0.0105,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0471,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "n_faces": 1,
+      "Barry": {
+        "max_sim": 0.1167,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0306,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.5935,
+        "hit": true
+      },
+      "Michelle": {
+        "max_sim": 0.0216,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": -0.0199,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0755,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "n_faces": 1,
+      "Barry": {
+        "max_sim": 0.1006,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": -0.0209,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.6533,
+        "hit": true
+      },
+      "Michelle": {
+        "max_sim": 0.0849,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": -0.0432,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.1161,
+        "hit": false
+      }
+    },
+    {
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "n_faces": 0,
+      "Barry": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Cheryl": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Evan": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Michelle": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Mike": {
+        "max_sim": 0.0,
+        "hit": false
+      },
+      "Steve": {
+        "max_sim": 0.0,
+        "hit": false
+      }
+    }
+  ]
+}

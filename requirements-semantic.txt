@@ -1,0 +1,13 @@
+# Florence / SmolVLM semantic labeling only (no InsightFace). Use with:
+#   scripts/annotate_video_semantic.py
+#   scripts/annotate_video_semantic_by_scene.py
+# pip install -r requirements-semantic.txt
+numpy>=1.24
+opencv-python-headless>=4.8
+torch>=2.0
+transformers>=4.46.0
+accelerate>=0.34.0
+safetensors>=0.4.0
+Pillow>=10.0.0
+einops>=0.7.0
+timm>=1.0.0

@@ -1,0 +1,619 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "sample_fps": null,
+  "frame_step": 1440,
+  "n_buckets": 3,
+  "duration_sec": 1251.5833333333333,
+  "backend": "florence2",
+  "model": "microsoft/Florence-2-base",
+  "buckets": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "t_sample": 30.0,
+      "semantic": {
+        "scene": "The image shows a woman sitting in a courtroom, speaking into a microphone. She has blonde hair and is wearing a black blazer. She appears to be in her late 40s or early 50s, with a serious expression on her face. Behind her, there are two other people, one of whom is a man wearing a suit and tie. The background is a wooden paneled wall. There is a blue bar graph on the right side of the image, indicating that the woman is in the middle of a panel discussion.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              500.79998779296875,
+              66.75499725341797,
+              639.0399780273438,
+              337.4930114746094
+            ]
+          },
+          {
+            "id": "od_2",
+            "region": "unknown",
+            "appearance": "woman",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              123.19999694824219,
+              44.78499984741211,
+              472.0,
+              337.4930114746094
+            ]
+          }
+        ],
+        "count_estimate": 2,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  250.55999755859375,
+                  69.45899963378906,
+                  360.6399841308594,
+                  211.7570037841797
+                ],
+                [
+                  500.79998779296875,
+                  66.75499725341797,
+                  639.0399780273438,
+                  337.4930114746094
+                ],
+                [
+                  123.19999694824219,
+                  44.78499984741211,
+                  472.0,
+                  337.4930114746094
+                ]
+              ],
+              "labels": [
+                "human face",
+                "man",
+                "woman"
+              ]
+            }
+          },
+          "dense_region_caption": null
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a woman sitting in a courtroom, speaking into a microphone. She has blonde hair and is wearing a black blazer. She appears to be in her late 40s or early 50s, with a serious expression on her face. Behind her, there are two other people, one of whom is a man wearing a suit and tie. The background is a wooden paneled wall. There is a blue bar graph on the right side of the image, indicating that the woman is in the middle of a panel discussion.</s>",
+            "OD": "</s><s>human face<loc_391><loc_205><loc_563><loc_626>man<loc_782><loc_197><loc_998><loc_998>woman<loc_192><loc_132><loc_737><loc_998></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "t_sample": 90.0,
+      "semantic": {
+        "scene": "The image shows a group of six people sitting on black stools in a room with a wooden paneled wall in the background. There are six people in total, six men and one woman, all of whom appear to be engaged in a conversation. The man on the left is wearing a red polo shirt and glasses, the man in the center is holding a microphone, and the woman on the right is sitting next to him with her hands clasped together in front of her. All of them are wearing casual clothes and are looking at the camera. The floor is covered with a red carpet.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              495.03997802734375,
+              33.63100051879883,
+              635.8399658203125,
+              301.3269958496094
+            ]
+          },
+          {
+            "id": "od_2",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              10.559999465942383,
+              34.30699920654297,
+              137.9199981689453,
+              289.15899658203125
+            ]
+          },
+          {
+            "id": "od_3",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              131.52000427246094,
+              41.06700134277344,
+              231.36000061035156,
+              275.6390075683594
+            ]
+          },
+          {
+            "id": "od_4",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              324.79998779296875,
+              42.75699996948242,
+              416.9599914550781,
+              274.2869873046875
+            ]
+          },
+          {
+            "id": "od_5",
+            "region": "unknown",
+            "appearance": "woman",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              223.0399932861328,
+              44.78499984741211,
+              340.1600036621094,
+              272.93499755859375
+            ]
+          },
+          {
+            "id": "od_6",
+            "region": "unknown",
+            "appearance": "woman",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              418.239990234375,
+              47.82699966430664,
+              509.7599792480469,
+              275.3009948730469
+            ]
+          }
+        ],
+        "count_estimate": 6,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  44.47999954223633,
+                  255.69700622558594,
+                  107.83999633789062,
+                  289.8349914550781
+                ],
+                [
+                  555.2000122070312,
+                  264.822998046875,
+                  596.7999877929688,
+                  300.989013671875
+                ],
+                [
+                  153.9199981689453,
+                  243.5290069580078,
+                  189.75999450683594,
+                  275.3009948730469
+                ],
+                [
+                  76.47999572753906,
+                  257.04901123046875,
+                  109.1199951171875,
+                  288.4830017089844
+                ],
+                [
+                  48.31999969482422,
+                  259.4150085449219,
+                  79.68000030517578,
+                  284.427001953125
+                ],
+                [
+                  522.5599975585938,
+                  269.89300537109375,
+                  550.719970703125,
+                  296.2569885253906
+                ],
+                [
+                  285.7599792480469,
+                  222.91099548339844,
+                  312.0,
+                  247.92300415039062
+                ],
+                [
+                  250.55999755859375,
+                  250.6269989013672,
+                  277.44000244140625,
+                  272.93499755859375
+                ],
+                [
+                  178.87998962402344,
+                  250.96499633789062,
+                  203.83999633789062,
+                  275.3009948730469
+                ],
+                [
+                  153.9199981689453,
+                  252.9929962158203,
+                  180.1599884033203,
+                  275.3009948730469
+                ],
+                [
+                  370.239990234375,
+                  249.27499389648438,
+                  392.6399841308594,
+                  274.2869873046875
+                ],
+                [
+                  350.3999938964844,
+                  247.2469940185547,
+                  372.1600036621094,
+                  272.59698486328125
+                ],
+                [
+                  462.3999938964844,
+                  249.61300659179688,
+                  482.8799743652344,
+                  275.6390075683594
+                ],
+                [
+                  443.1999816894531,
+                  247.92300415039062,
+                  463.67999267578125,
+                  267.1889953613281
+                ],
+                [
+                  495.03997802734375,
+                  33.63100051879883,
+                  635.8399658203125,
+                  301.3269958496094
+                ],
+                [
+                  10.559999465942383,
+                  34.30699920654297,
+                  137.9199981689453,
+                  289.15899658203125
+                ],
+                [
+                  131.52000427246094,
+                  41.06700134277344,
+                  231.36000061035156,
+                  275.6390075683594
+                ],
+                [
+                  324.79998779296875,
+                  42.75699996948242,
+                  416.9599914550781,
+                  274.2869873046875
+                ],
+                [
+                  326.7200012207031,
+                  82.97899627685547,
+                  415.67999267578125,
+                  250.96499633789062
+                ],
+                [
+                  223.0399932861328,
+                  44.78499984741211,
+                  340.1600036621094,
+                  272.93499755859375
+                ],
+                [
+                  418.239990234375,
+                  47.82699966430664,
+                  509.7599792480469,
+                  275.3009948730469
+                ]
+              ],
+              "labels": [
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "man",
+                "man",
+                "man",
+                "man",
+                "suit",
+                "woman",
+                "woman"
+              ]
+            }
+          },
+          "dense_region_caption": null
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a group of six people sitting on black stools in a room with a wooden paneled wall in the background. There are six people in total, six men and one woman, all of whom appear to be engaged in a conversation. The man on the left is wearing a red polo shirt and glasses, the man in the center is holding a microphone, and the woman on the right is sitting next to him with her hands clasped together in front of her. All of them are wearing casual clothes and are looking at the camera. The floor is covered with a red carpet.</s>",
+            "OD": "</s><s>footwear<loc_69><loc_756><loc_168><loc_857><loc_867><loc_783><loc_932><loc_890><loc_240><loc_720><loc_296><loc_814><loc_119><loc_760><loc_170><loc_853><loc_75><loc_767><loc_124><loc_841><loc_816><loc_798><loc_860><loc_876><loc_446><loc_659><loc_487><loc_733><loc_391><loc_741><loc_433><loc_807><loc_279><loc_742><loc_318><loc_814><loc_240><loc_748><loc_281><loc_814><loc_578><loc_737><loc_613><loc_811><loc_547><loc_731><loc_581><loc_806><loc_722><loc_738><loc_754><loc_815><loc_692><loc_733><loc_724><loc_790>man<loc_773><loc_99><loc_993><loc_891><loc_16><loc_101><loc_215><loc_855><loc_205><loc_121><loc_361><loc_815><loc_507><loc_126><loc_651><loc_811>suit<loc_510><loc_245><loc_649><loc_742>woman<loc_348><loc_132><loc_531><loc_807><loc_653><loc_141><loc_796><loc_814></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "t_sample": 150.0,
+      "semantic": {
+        "scene": "The image shows a group of six people sitting on black stools in a room with a wooden paneled wall in the background. There are six people in total, six men and one woman, all of whom appear to be engaged in a conversation. The man on the left is wearing a red polo shirt and glasses, the man in the center is holding a microphone, and the woman on the right is sitting next to him with her hands clasped together in front of her. All of them are wearing casual clothing and are looking at the camera. The floor is covered with a red carpet.",
+        "visibility": "fair",
+        "people": [
+          {
+            "id": "od_1",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              494.3999938964844,
+              33.63100051879883,
+              635.8399658203125,
+              299.9750061035156
+            ]
+          },
+          {
+            "id": "od_2",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              13.119999885559082,
+              34.30699920654297,
+              141.75999450683594,
+              299.9750061035156
+            ]
+          },
+          {
+            "id": "od_3",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              130.239990234375,
+              35.32099914550781,
+              251.83999633789062,
+              275.6390075683594
+            ]
+          },
+          {
+            "id": "od_4",
+            "region": "unknown",
+            "appearance": "man",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              326.0799865722656,
+              42.41899871826172,
+              416.9599914550781,
+              274.2869873046875
+            ]
+          },
+          {
+            "id": "od_5",
+            "region": "unknown",
+            "appearance": "woman",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              418.239990234375,
+              48.165000915527344,
+              510.3999938964844,
+              276.31500244140625
+            ]
+          },
+          {
+            "id": "od_6",
+            "region": "unknown",
+            "appearance": "woman",
+            "clothing": "",
+            "activity": "unknown",
+            "confidence": 0.7,
+            "bbox_xyxy": [
+              236.47999572753906,
+              47.1510009765625,
+              324.79998779296875,
+              272.93499755859375
+            ]
+          }
+        ],
+        "count_estimate": 6,
+        "florence": {
+          "caption_parsed_hint": "Use official task tokens only; no custom prompts.",
+          "object_detection": {
+            "<OD>": {
+              "bboxes": [
+                [
+                  554.5599975585938,
+                  264.4849853515625,
+                  597.4400024414062,
+                  299.6369934082031
+                ],
+                [
+                  82.87999725341797,
+                  265.8370056152344,
+                  124.47999572753906,
+                  299.6369934082031
+                ],
+                [
+                  153.9199981689453,
+                  243.5290069580078,
+                  187.83999633789062,
+                  275.6390075683594
+                ],
+                [
+                  461.1199951171875,
+                  239.81100463867188,
+                  482.8799743652344,
+                  276.6529846191406
+                ],
+                [
+                  48.31999969482422,
+                  260.09100341796875,
+                  79.04000091552734,
+                  282.73699951171875
+                ],
+                [
+                  285.7599792480469,
+                  222.91099548339844,
+                  312.0,
+                  247.92300415039062
+                ],
+                [
+                  249.9199981689453,
+                  250.6269989013672,
+                  277.44000244140625,
+                  273.27301025390625
+                ],
+                [
+                  178.87998962402344,
+                  250.28900146484375,
+                  203.1999969482422,
+                  275.3009948730469
+                ],
+                [
+                  369.6000061035156,
+                  248.26100158691406,
+                  392.0,
+                  274.2869873046875
+                ],
+                [
+                  153.9199981689453,
+                  252.9929962158203,
+                  179.51998901367188,
+                  275.6390075683594
+                ],
+                [
+                  350.3999938964844,
+                  247.2469940185547,
+                  372.1600036621094,
+                  272.59698486328125
+                ],
+                [
+                  523.2000122070312,
+                  274.2869873046875,
+                  550.0800170898438,
+                  294.5669860839844
+                ],
+                [
+                  443.1999816894531,
+                  247.2469940185547,
+                  463.03997802734375,
+                  268.5409851074219
+                ],
+                [
+                  494.3999938964844,
+                  33.63100051879883,
+                  635.8399658203125,
+                  299.9750061035156
+                ],
+                [
+                  13.119999885559082,
+                  34.30699920654297,
+                  141.75999450683594,
+                  299.9750061035156
+                ],
+                [
+                  130.239990234375,
+                  35.32099914550781,
+                  251.83999633789062,
+                  275.6390075683594
+                ],
+                [
+                  326.0799865722656,
+                  42.41899871826172,
+                  416.9599914550781,
+                  274.2869873046875
+                ],
+                [
+                  418.239990234375,
+                  48.165000915527344,
+                  510.3999938964844,
+                  276.31500244140625
+                ],
+                [
+                  236.47999572753906,
+                  47.1510009765625,
+                  324.79998779296875,
+                  272.93499755859375
+                ]
+              ],
+              "labels": [
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "footwear",
+                "man",
+                "man",
+                "man",
+                "man",
+                "woman",
+                "woman"
+              ]
+            }
+          },
+          "dense_region_caption": null
+        },
+        "notes": "Florence-2: caption from <MORE_DETAILED_CAPTION>; people[] from <OD> person-like labels+bboxes when run_od=True. Stability: do_sample=False, num_beams=3, post_process_generation; generate(use_cache=False) avoids cache bugs with some transformers+Florence builds.",
+        "_meta": {
+          "backend": "florence2",
+          "model_id": "microsoft/Florence-2-base",
+          "device": "mps",
+          "num_beams": 3,
+          "raw_decode_by_task": {
+            "MORE_DETAILED_CAPTION": "</s><s>The image shows a group of six people sitting on black stools in a room with a wooden paneled wall in the background. There are six people in total, six men and one woman, all of whom appear to be engaged in a conversation. The man on the left is wearing a red polo shirt and glasses, the man in the center is holding a microphone, and the woman on the right is sitting next to him with her hands clasped together in front of her. All of them are wearing casual clothing and are looking at the camera. The floor is covered with a red carpet.</s>",
+            "OD": "</s><s>footwear<loc_866><loc_782><loc_933><loc_886><loc_129><loc_786><loc_194><loc_886><loc_240><loc_720><loc_293><loc_815><loc_720><loc_709><loc_754><loc_818><loc_75><loc_769><loc_123><loc_836><loc_446><loc_659><loc_487><loc_733><loc_390><loc_741><loc_433><loc_808><loc_279><loc_740><loc_317><loc_814><loc_577><loc_734><loc_612><loc_811><loc_240><loc_748><loc_280><loc_815><loc_547><loc_731><loc_581><loc_806><loc_817><loc_811><loc_859><loc_871><loc_692><loc_731><loc_723><loc_794>man<loc_772><loc_99><loc_993><loc_887><loc_20><loc_101><loc_221><loc_887><loc_203><loc_104><loc_393><loc_815><loc_509><loc_125><loc_651><loc_811>woman<loc_653><loc_142><loc_797><loc_817><loc_369><loc_139><loc_507><loc_807></s>"
+          },
+          "parse_ok": true
+        }
+      }
+    }
+  ]
+}

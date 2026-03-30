@@ -1,0 +1,108 @@
+{
+  "mode": "overlap",
+  "gt_md": "sample/panel_ground_truth.md",
+  "image_map": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/image_to_person.json",
+  "results_dir": "sample/eval_out_video_buffalo_s",
+  "per_target": [
+    {
+      "image": "606c3085101e043d7b8e339430aa46af.png",
+      "person": "Barry",
+      "n_segments": 21,
+      "gt_intervals": 30,
+      "tp": 1,
+      "fp": 0,
+      "fn": 20,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 0.0476,
+      "f1": 0.0909,
+      "accuracy": 0.0476
+    },
+    {
+      "image": "e60f637c434d479e7a1d5db6b41da16d.png",
+      "person": "Cheryl",
+      "n_segments": 21,
+      "gt_intervals": 29,
+      "tp": 0,
+      "fp": 0,
+      "fn": 21,
+      "tn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
+    },
+    {
+      "image": "bd2d0c650fd58143fc6c4681071e5fed.png",
+      "person": "Evan",
+      "n_segments": 21,
+      "gt_intervals": 30,
+      "tp": 8,
+      "fp": 0,
+      "fn": 13,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 0.381,
+      "f1": 0.5517,
+      "accuracy": 0.381
+    },
+    {
+      "image": "f120b159edc5b4f1b902226c35175cad.png",
+      "person": "Michelle",
+      "n_segments": 21,
+      "gt_intervals": 28,
+      "tp": 1,
+      "fp": 0,
+      "fn": 20,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 0.0476,
+      "f1": 0.0909,
+      "accuracy": 0.0476
+    },
+    {
+      "image": "e4f6a609bb4351085fde18a95a7d16a3.png",
+      "person": "Mike",
+      "n_segments": 21,
+      "gt_intervals": 41,
+      "tp": 0,
+      "fp": 0,
+      "fn": 21,
+      "tn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
+    },
+    {
+      "image": "9f0d174159c8e510914ab4996f1fd260.png",
+      "person": "Steve",
+      "n_segments": 21,
+      "gt_intervals": 29,
+      "tp": 4,
+      "fp": 0,
+      "fn": 17,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 0.1905,
+      "f1": 0.32,
+      "accuracy": 0.1905
+    }
+  ],
+  "macro_avg_over_targets": {
+    "n_evaluated": 6,
+    "precision": 0.6667,
+    "recall": 0.1111,
+    "f1": 0.1756
+  },
+  "pooled_all_segments": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 112,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.1111,
+    "f1": 0.2,
+    "accuracy": 0.1111
+  }
+}

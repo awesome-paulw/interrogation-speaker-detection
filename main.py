@@ -53,13 +53,24 @@ def main():
     parser.add_argument(
         "--whisper-model",
         default=config.WHISPER_MODEL,
-        choices=["tiny", "base", "small", "medium", "large"],
-        help="Whisper model size (default: %(default)s)"
+        help="WhisperX / faster-whisper model id (default: %(default)s), e.g. large-v3",
     )
     parser.add_argument(
         "--face-threshold", "-ft",
         type=float, default=config.FACE_SIM_THRESHOLD,
         help=f"Face similarity threshold (default: {config.FACE_SIM_THRESHOLD})"
+    )
+    parser.add_argument(
+        "--sample-fps",
+        type=float,
+        default=None,
+        help="With --no-whisper: samples per second (default: config.VIDEO_SAMPLE_FPS)",
+    )
+    parser.add_argument(
+        "--frame-step",
+        type=int,
+        default=None,
+        help="With --no-whisper: process every Nth frame (overrides --sample-fps if both set)",
     )
     parser.add_argument(
         "--mouth-threshold", "-mt",
@@ -97,6 +108,15 @@ def main():
     print(f"Face threshold: {config.FACE_SIM_THRESHOLD}")
     print(f"Mouth threshold: {config.MOUTH_MOTION_THRESHOLD}")
     print(f"Whisper: {'disabled' if args.no_whisper else config.WHISPER_MODEL}")
+    if args.no_whisper:
+        if args.sample_fps is not None and args.frame_step is not None:
+            print("Error: use only one of --sample-fps and --frame-step", file=sys.stderr)
+            sys.exit(1)
+        if args.frame_step is not None:
+            print(f"Fixed timeline: frame_step={args.frame_step}")
+        else:
+            sf = args.sample_fps if args.sample_fps is not None else config.VIDEO_SAMPLE_FPS
+            print(f"Fixed timeline: sample_fps={sf}")
     print("=" * 50)
 
     # Step 1: Load face model and extract target embeddings
@@ -126,7 +146,19 @@ def main():
 
     # Step 3: Process video
     print(f"\n[3/3] Processing video...")
-    results = process_video(str(video_path), target_embeddings, whisper_result)
+    sf_kw = {}
+    if whisper_result is None:
+        if args.frame_step is not None:
+            sf_kw["frame_step"] = args.frame_step
+        elif args.sample_fps is not None:
+            sf_kw["sample_fps"] = args.sample_fps
+    results = process_video(
+        str(video_path),
+        target_embeddings,
+        whisper_result,
+        sample_fps=sf_kw.get("sample_fps"),
+        frame_step=sf_kw.get("frame_step"),
+    )
 
     # Summary
     total_segments = len(results)
@@ -146,7 +178,17 @@ def main():
         "config": {
             "face_threshold": config.FACE_SIM_THRESHOLD,
             "mouth_threshold": config.MOUTH_MOTION_THRESHOLD,
-            "whisper_model": config.WHISPER_MODEL if whisper_result else None
+            "whisper_model": config.WHISPER_MODEL if whisper_result else None,
+            "sample_fps": (
+                args.sample_fps
+                if whisper_result is None and args.frame_step is None and args.sample_fps is not None
+                else (
+                    float(config.VIDEO_SAMPLE_FPS)
+                    if whisper_result is None and args.frame_step is None
+                    else None
+                )
+            ),
+            "frame_step": (args.frame_step if whisper_result is None else None),
         },
         "segments": results
     }

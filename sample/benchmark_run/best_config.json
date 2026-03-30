@@ -1,0 +1,18 @@
+{
+  "total_score": 2057.771047033859,
+  "face_sim_threshold": 0.5,
+  "face_model_pack": "buffalo_l",
+  "FACE_DET_THRESH": 0.25,
+  "FACE_DET_SIZE": [
+    640,
+    640
+  ],
+  "force_cpu": true,
+  "metrics": {
+    "score": 857.7710470338591,
+    "mean_sim": 0.8234540648632925,
+    "mean_hit": 0.18263090676883778,
+    "hr_std": 0.25927184160623384
+  },
+  "config_py_snippet": "FACE_MODEL_PACK = \"buffalo_l\"\nFACE_DET_THRESH = 0.25\nFACE_DET_SIZE = (640, 640)\nFACE_SIM_THRESHOLD = 0.5\n# On macOS buffalo_s: set force_cpu False for CoreML in load_face_model # or True for CPU-only baseline (see benchmark winner).\n"
+}

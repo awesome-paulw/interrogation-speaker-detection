@@ -1,0 +1,1731 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "evidence_json": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/florence_full_20min_evidence.json",
+  "gt_md": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/panel_ground_truth.md",
+  "ref_bundle_dir": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/fullbodyface",
+  "ref_layout": "bundle_fullbodyface",
+  "face_ref_dir": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/faceonly",
+  "body_ref_dir": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/fullbody",
+  "data_dir": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample",
+  "face_ref_map": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/image_to_person.json",
+  "reid_backbone": "osnet_market1501",
+  "reid_dim": 512,
+  "reid_weights": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/.reid_cache/osnet_x1_0_market1501.pt",
+  "reid_threshold_mode": "auto_p10_gt_visible",
+  "reid_threshold_used": 0.5205809593200683,
+  "reid_fpr_gt_negative_at_threshold_used": 0.8462,
+  "note": "reid_verification / face_verification: closed-set (correct ref must beat other 5 refs on same K crops). If gt_visible_reid_max and gt_negative_reid_max overlap, absolute-threshold recall is optimistic; use sweep FPR + verification.",
+  "top_k_crops": 6,
+  "face_threshold": 0.45,
+  "gt_visible_pairs": 65,
+  "reid_recall": {
+    "n": 65,
+    "hits": 58,
+    "recall": 0.8923,
+    "threshold": 0.5205809593200683
+  },
+  "face_recall": {
+    "n": 65,
+    "hits": 3,
+    "recall": 0.0462,
+    "threshold": 0.45
+  },
+  "reid_verification_rate": 0.1692,
+  "face_verification_rate": 0.1538,
+  "reid_threshold_sweep": [
+    {
+      "threshold": 0.25,
+      "gt_visible_recall": 1.0,
+      "gt_visible_hits": 65,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.3,
+      "gt_visible_recall": 1.0,
+      "gt_visible_hits": 65,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.35,
+      "gt_visible_recall": 1.0,
+      "gt_visible_hits": 65,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.4,
+      "gt_visible_recall": 1.0,
+      "gt_visible_hits": 65,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.45,
+      "gt_visible_recall": 1.0,
+      "gt_visible_hits": 65,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.5,
+      "gt_visible_recall": 0.9846,
+      "gt_visible_hits": 64,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 1.0,
+      "gt_negative_hits": 13,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.55,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.6,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.65,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.7,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.75,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.8,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    },
+    {
+      "threshold": 0.85,
+      "gt_visible_recall": 0.8308,
+      "gt_visible_hits": 54,
+      "gt_visible_n": 65,
+      "gt_negative_fpr": 0.8462,
+      "gt_negative_hits": 11,
+      "gt_negative_n": 13
+    }
+  ],
+  "gt_visible_score_summary": {
+    "gt_visible_reid_max": {
+      "mean": 0.892,
+      "min": 0.4932,
+      "max": 1.0,
+      "p10": 0.5206,
+      "p25": 0.9351,
+      "p50": 0.9677
+    },
+    "gt_visible_face_max": {
+      "mean": 0.0774,
+      "min": 0.0,
+      "max": 0.6162,
+      "p10": 0.0,
+      "p25": 0.0048,
+      "p50": 0.0542
+    },
+    "gt_negative_reid_max": {
+      "mean": 0.8956,
+      "min": 0.5084,
+      "max": 0.9845,
+      "p10": 0.5987,
+      "p25": 0.9454,
+      "p50": 0.9627
+    }
+  },
+  "buckets": [
+    {
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "man"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        },
+        {
+          "od_index": 19,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5328,
+        "Cheryl": 1.0,
+        "Evan": 1.0,
+        "Michelle": 1.0,
+        "Mike": 1.0,
+        "Steve": 1.0
+      },
+      "face_max_by_person": {
+        "Barry": 0.1293,
+        "Cheryl": 0.0,
+        "Evan": 0.0727,
+        "Michelle": 0.0809,
+        "Mike": 0.0,
+        "Steve": 0.0739
+      }
+    },
+    {
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "man"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5157,
+        "Cheryl": 0.9694,
+        "Evan": 0.9615,
+        "Michelle": 0.9954,
+        "Mike": 0.9907,
+        "Steve": 0.9696
+      },
+      "face_max_by_person": {
+        "Barry": 0.0926,
+        "Cheryl": 0.1244,
+        "Evan": 0.1258,
+        "Michelle": 0.0542,
+        "Mike": 0.0348,
+        "Steve": 0.5451
+      }
+    },
+    {
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.4932,
+        "Cheryl": 0.9659,
+        "Evan": 0.9845,
+        "Michelle": 0.9876,
+        "Mike": 0.9829,
+        "Steve": 0.9546
+      },
+      "face_max_by_person": {
+        "Barry": 0.1029,
+        "Cheryl": 0.0189,
+        "Evan": 0.0305,
+        "Michelle": 0.0,
+        "Mike": 0.0048,
+        "Steve": 0.0351
+      }
+    },
+    {
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 11,
+          "label": "man"
+        },
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "woman"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.51,
+        "Cheryl": 0.9349,
+        "Evan": 0.9739,
+        "Michelle": 0.9798,
+        "Mike": 0.9511,
+        "Steve": 0.9627
+      },
+      "face_max_by_person": {
+        "Barry": 0.1202,
+        "Cheryl": 0.0893,
+        "Evan": 0.1215,
+        "Michelle": 0.0512,
+        "Mike": 0.0641,
+        "Steve": 0.5054
+      }
+    },
+    {
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5145,
+        "Cheryl": 0.9546,
+        "Evan": 0.9896,
+        "Michelle": 0.9897,
+        "Mike": 0.9799,
+        "Steve": 0.9657
+      },
+      "face_max_by_person": {
+        "Barry": 0.0403,
+        "Cheryl": 0.0,
+        "Evan": 0.1229,
+        "Michelle": 0.0,
+        "Mike": 0.0,
+        "Steve": 0.0607
+      }
+    },
+    {
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 11,
+          "label": "man"
+        },
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5175,
+        "Cheryl": 0.9531,
+        "Evan": 0.9265,
+        "Michelle": 0.9864,
+        "Mike": 0.9486,
+        "Steve": 0.9833
+      },
+      "face_max_by_person": {
+        "Barry": 0.1281,
+        "Cheryl": 0.0845,
+        "Evan": 0.0704,
+        "Michelle": 0.1274,
+        "Mike": 0.0558,
+        "Steve": 0.5395
+      }
+    },
+    {
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5211,
+        "Cheryl": 0.9569,
+        "Evan": 0.8991,
+        "Michelle": 0.9903,
+        "Mike": 0.9851,
+        "Steve": 0.9794
+      },
+      "face_max_by_person": {
+        "Barry": 0.1045,
+        "Cheryl": 0.0,
+        "Evan": 0.0971,
+        "Michelle": 0.0,
+        "Mike": 0.0,
+        "Steve": 0.0524
+      }
+    },
+    {
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5203,
+        "Cheryl": 0.9713,
+        "Evan": 0.9353,
+        "Michelle": 0.9873,
+        "Mike": 0.9809,
+        "Steve": 0.953
+      },
+      "face_max_by_person": {
+        "Barry": 0.0814,
+        "Cheryl": 0.0,
+        "Evan": 0.0922,
+        "Michelle": 0.0084,
+        "Mike": 0.0,
+        "Steve": 0.0453
+      }
+    },
+    {
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 11,
+          "label": "man"
+        },
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5084,
+        "Cheryl": 0.9735,
+        "Evan": 0.9517,
+        "Michelle": 0.9837,
+        "Mike": 0.9454,
+        "Steve": 0.9845
+      },
+      "face_max_by_person": {
+        "Barry": 0.0978,
+        "Cheryl": 0.0,
+        "Evan": 0.0498,
+        "Michelle": 0.0227,
+        "Mike": 0.0,
+        "Steve": 0.0859
+      }
+    },
+    {
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "woman"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5305,
+        "Cheryl": 0.9739,
+        "Evan": 0.9446,
+        "Michelle": 0.9839,
+        "Mike": 0.9529,
+        "Steve": 0.9703
+      },
+      "face_max_by_person": {
+        "Barry": 0.0591,
+        "Cheryl": 0.0819,
+        "Evan": 0.0491,
+        "Michelle": 0.0467,
+        "Mike": 0.0204,
+        "Steve": 0.6162
+      }
+    },
+    {
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "man"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        },
+        {
+          "od_index": 19,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5093,
+        "Cheryl": 0.9677,
+        "Evan": 0.9314,
+        "Michelle": 0.9711,
+        "Mike": 0.9351,
+        "Steve": 0.9727
+      },
+      "face_max_by_person": {
+        "Barry": 0.0803,
+        "Cheryl": 0.0,
+        "Evan": 0.1038,
+        "Michelle": 0.0,
+        "Mike": 0.0,
+        "Steve": 0.0206
+      }
+    },
+    {
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 16,
+          "label": "man"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        },
+        {
+          "od_index": 19,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5132,
+        "Cheryl": 0.9602,
+        "Evan": 0.9805,
+        "Michelle": 0.9666,
+        "Mike": 0.9411,
+        "Steve": 0.971
+      },
+      "face_max_by_person": {
+        "Barry": 0.1049,
+        "Cheryl": 0.0,
+        "Evan": 0.0,
+        "Michelle": 0.0841,
+        "Mike": 0.0,
+        "Steve": 0.1157
+      }
+    },
+    {
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "n_crops": 6,
+      "crop_meta": [
+        {
+          "od_index": 12,
+          "label": "man"
+        },
+        {
+          "od_index": 13,
+          "label": "man"
+        },
+        {
+          "od_index": 14,
+          "label": "man"
+        },
+        {
+          "od_index": 15,
+          "label": "man"
+        },
+        {
+          "od_index": 17,
+          "label": "woman"
+        },
+        {
+          "od_index": 18,
+          "label": "woman"
+        }
+      ],
+      "reid_max_by_person": {
+        "Barry": 0.5254,
+        "Cheryl": 0.9568,
+        "Evan": 0.9232,
+        "Michelle": 0.9776,
+        "Mike": 0.9355,
+        "Steve": 0.9736
+      },
+      "face_max_by_person": {
+        "Barry": 0.1117,
+        "Cheryl": 0.0,
+        "Evan": 0.0074,
+        "Michelle": 0.0443,
+        "Mike": 0.0,
+        "Steve": 0.1059
+      }
+    }
+  ],
+  "eval_rows": [
+    {
+      "person": "Barry",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 0.5327603816986084,
+      "reid_impostor_max": 1.0000001192092896,
+      "reid_margin": -0.46723973751068115,
+      "face_max": 0.12929929792881012,
+      "face_impostor_max": 0.08090338110923767,
+      "face_margin": 0.04839591681957245
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 1.0000001192092896,
+      "reid_impostor_max": 1.0,
+      "reid_margin": 1.1920928955078125e-07,
+      "face_max": 0.0,
+      "face_impostor_max": 0.12929929792881012,
+      "face_margin": -0.12929929792881012
+    },
+    {
+      "person": "Evan",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 1.0,
+      "reid_impostor_max": 1.0000001192092896,
+      "reid_margin": -1.1920928955078125e-07,
+      "face_max": 0.07274770736694336,
+      "face_impostor_max": 0.12929929792881012,
+      "face_margin": -0.05655159056186676
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 1.0,
+      "reid_impostor_max": 1.0000001192092896,
+      "reid_margin": -1.1920928955078125e-07,
+      "face_max": 0.08090338110923767,
+      "face_impostor_max": 0.12929929792881012,
+      "face_margin": -0.04839591681957245
+    },
+    {
+      "person": "Mike",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 0.9999998807907104,
+      "reid_impostor_max": 1.0000001192092896,
+      "reid_margin": -2.384185791015625e-07,
+      "face_max": 0.0,
+      "face_impostor_max": 0.12929929792881012,
+      "face_margin": -0.12929929792881012
+    },
+    {
+      "person": "Steve",
+      "t_sample": 84.0,
+      "bucket_index": 5,
+      "gt_visible": true,
+      "reid_max": 1.0,
+      "reid_impostor_max": 1.0000001192092896,
+      "reid_margin": -1.1920928955078125e-07,
+      "face_max": 0.07387655973434448,
+      "face_impostor_max": 0.12929929792881012,
+      "face_margin": -0.05542273819446564
+    },
+    {
+      "person": "Barry",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.5156873464584351,
+      "reid_impostor_max": 0.995429515838623,
+      "reid_margin": -0.479742169380188,
+      "face_max": 0.09259770065546036,
+      "face_impostor_max": 0.545148491859436,
+      "face_margin": -0.4525507912039757
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.9694320559501648,
+      "reid_impostor_max": 0.995429515838623,
+      "reid_margin": -0.025997459888458252,
+      "face_max": 0.12444475293159485,
+      "face_impostor_max": 0.545148491859436,
+      "face_margin": -0.4207037389278412
+    },
+    {
+      "person": "Evan",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.9615471959114075,
+      "reid_impostor_max": 0.995429515838623,
+      "reid_margin": -0.033882319927215576,
+      "face_max": 0.12581767141819,
+      "face_impostor_max": 0.545148491859436,
+      "face_margin": -0.41933082044124603
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.995429515838623,
+      "reid_impostor_max": 0.9907423853874207,
+      "reid_margin": 0.004687130451202393,
+      "face_max": 0.05417722463607788,
+      "face_impostor_max": 0.545148491859436,
+      "face_margin": -0.49097126722335815
+    },
+    {
+      "person": "Mike",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.9907423853874207,
+      "reid_impostor_max": 0.995429515838623,
+      "reid_margin": -0.004687130451202393,
+      "face_max": 0.03479166328907013,
+      "face_impostor_max": 0.545148491859436,
+      "face_margin": -0.5103568285703659
+    },
+    {
+      "person": "Steve",
+      "t_sample": 142.0,
+      "bucket_index": 7,
+      "gt_visible": true,
+      "reid_max": 0.969594419002533,
+      "reid_impostor_max": 0.995429515838623,
+      "reid_margin": -0.025835096836090088,
+      "face_max": 0.545148491859436,
+      "face_impostor_max": 0.12581767141819,
+      "face_margin": 0.41933082044124603
+    },
+    {
+      "person": "Barry",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.49324071407318115,
+      "reid_impostor_max": 0.9876151084899902,
+      "reid_margin": -0.4943743944168091,
+      "face_max": 0.10288786888122559,
+      "face_impostor_max": 0.03514159470796585,
+      "face_margin": 0.06774627417325974
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.9659072160720825,
+      "reid_impostor_max": 0.9876151084899902,
+      "reid_margin": -0.021707892417907715,
+      "face_max": 0.018855519592761993,
+      "face_impostor_max": 0.10288786888122559,
+      "face_margin": -0.08403234928846359
+    },
+    {
+      "person": "Evan",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.9845341444015503,
+      "reid_impostor_max": 0.9876151084899902,
+      "reid_margin": -0.0030809640884399414,
+      "face_max": 0.03045593947172165,
+      "face_impostor_max": 0.10288786888122559,
+      "face_margin": -0.07243192940950394
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.9876151084899902,
+      "reid_impostor_max": 0.9845341444015503,
+      "reid_margin": 0.0030809640884399414,
+      "face_max": 0.0,
+      "face_impostor_max": 0.10288786888122559,
+      "face_margin": -0.10288786888122559
+    },
+    {
+      "person": "Mike",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.9828740954399109,
+      "reid_impostor_max": 0.9876151084899902,
+      "reid_margin": -0.004741013050079346,
+      "face_max": 0.004772409331053495,
+      "face_impostor_max": 0.10288786888122559,
+      "face_margin": -0.09811545955017209
+    },
+    {
+      "person": "Steve",
+      "t_sample": 225.0,
+      "bucket_index": 9,
+      "gt_visible": true,
+      "reid_max": 0.9546051025390625,
+      "reid_impostor_max": 0.9876151084899902,
+      "reid_margin": -0.033010005950927734,
+      "face_max": 0.03514159470796585,
+      "face_impostor_max": 0.10288786888122559,
+      "face_margin": -0.06774627417325974
+    },
+    {
+      "person": "Barry",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": true,
+      "reid_max": 0.5100342035293579,
+      "reid_impostor_max": 0.9798484444618225,
+      "reid_margin": -0.4698142409324646,
+      "face_max": 0.12017759680747986,
+      "face_impostor_max": 0.5054189562797546,
+      "face_margin": -0.3852413594722748
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": true,
+      "reid_max": 0.9349076747894287,
+      "reid_impostor_max": 0.9798484444618225,
+      "reid_margin": -0.0449407696723938,
+      "face_max": 0.08934900164604187,
+      "face_impostor_max": 0.5054189562797546,
+      "face_margin": -0.41606995463371277
+    },
+    {
+      "person": "Evan",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": true,
+      "reid_max": 0.9739464521408081,
+      "reid_impostor_max": 0.9798484444618225,
+      "reid_margin": -0.005901992321014404,
+      "face_max": 0.12149067223072052,
+      "face_impostor_max": 0.5054189562797546,
+      "face_margin": -0.3839282840490341
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": true,
+      "reid_max": 0.9798484444618225,
+      "reid_impostor_max": 0.9739464521408081,
+      "reid_margin": 0.005901992321014404,
+      "face_max": 0.051192767918109894,
+      "face_impostor_max": 0.5054189562797546,
+      "face_margin": -0.45422618836164474
+    },
+    {
+      "person": "Mike",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": true,
+      "reid_max": 0.9511244893074036,
+      "reid_impostor_max": 0.9798484444618225,
+      "reid_margin": -0.028723955154418945,
+      "face_max": 0.06412909924983978,
+      "face_impostor_max": 0.5054189562797546,
+      "face_margin": -0.44128985702991486
+    },
+    {
+      "person": "Steve",
+      "t_sample": 328.5,
+      "bucket_index": 11,
+      "gt_visible": false,
+      "reid_max": 0.9627025127410889,
+      "reid_impostor_max": 0.9798484444618225,
+      "reid_margin": -0.017145931720733643,
+      "face_max": 0.5054189562797546,
+      "face_impostor_max": 0.12149067223072052,
+      "face_margin": 0.3839282840490341
+    },
+    {
+      "person": "Barry",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.5144894123077393,
+      "reid_impostor_max": 0.9897207021713257,
+      "reid_margin": -0.4752312898635864,
+      "face_max": 0.04027333855628967,
+      "face_impostor_max": 0.12289053201675415,
+      "face_margin": -0.08261719346046448
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.9545689821243286,
+      "reid_impostor_max": 0.9897207021713257,
+      "reid_margin": -0.03515172004699707,
+      "face_max": 0.0,
+      "face_impostor_max": 0.12289053201675415,
+      "face_margin": -0.12289053201675415
+    },
+    {
+      "person": "Evan",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.9896456599235535,
+      "reid_impostor_max": 0.9897207021713257,
+      "reid_margin": -7.50422477722168e-05,
+      "face_max": 0.12289053201675415,
+      "face_impostor_max": 0.060704827308654785,
+      "face_margin": 0.062185704708099365
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.9897207021713257,
+      "reid_impostor_max": 0.9896456599235535,
+      "reid_margin": 7.50422477722168e-05,
+      "face_max": 0.0,
+      "face_impostor_max": 0.12289053201675415,
+      "face_margin": -0.12289053201675415
+    },
+    {
+      "person": "Mike",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.9799398183822632,
+      "reid_impostor_max": 0.9897207021713257,
+      "reid_margin": -0.0097808837890625,
+      "face_max": 0.0,
+      "face_impostor_max": 0.12289053201675415,
+      "face_margin": -0.12289053201675415
+    },
+    {
+      "person": "Steve",
+      "t_sample": 407.75,
+      "bucket_index": 13,
+      "gt_visible": true,
+      "reid_max": 0.9656714200973511,
+      "reid_impostor_max": 0.9897207021713257,
+      "reid_margin": -0.02404928207397461,
+      "face_max": 0.060704827308654785,
+      "face_impostor_max": 0.12289053201675415,
+      "face_margin": -0.062185704708099365
+    },
+    {
+      "person": "Barry",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.5175412893295288,
+      "reid_impostor_max": 0.986365795135498,
+      "reid_margin": -0.46882450580596924,
+      "face_max": 0.1280740201473236,
+      "face_impostor_max": 0.539531946182251,
+      "face_margin": -0.41145792603492737
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.9530779123306274,
+      "reid_impostor_max": 0.986365795135498,
+      "reid_margin": -0.033287882804870605,
+      "face_max": 0.08452776074409485,
+      "face_impostor_max": 0.539531946182251,
+      "face_margin": -0.45500418543815613
+    },
+    {
+      "person": "Evan",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.926543116569519,
+      "reid_impostor_max": 0.986365795135498,
+      "reid_margin": -0.059822678565979004,
+      "face_max": 0.07035929709672928,
+      "face_impostor_max": 0.539531946182251,
+      "face_margin": -0.4691726490855217
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.986365795135498,
+      "reid_impostor_max": 0.9832746386528015,
+      "reid_margin": 0.003091156482696533,
+      "face_max": 0.1274416744709015,
+      "face_impostor_max": 0.539531946182251,
+      "face_margin": -0.4120902717113495
+    },
+    {
+      "person": "Mike",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.9485676288604736,
+      "reid_impostor_max": 0.986365795135498,
+      "reid_margin": -0.037798166275024414,
+      "face_max": 0.055828388780355453,
+      "face_impostor_max": 0.539531946182251,
+      "face_margin": -0.4837035574018955
+    },
+    {
+      "person": "Steve",
+      "t_sample": 471.75,
+      "bucket_index": 15,
+      "gt_visible": true,
+      "reid_max": 0.9832746386528015,
+      "reid_impostor_max": 0.986365795135498,
+      "reid_margin": -0.003091156482696533,
+      "face_max": 0.539531946182251,
+      "face_impostor_max": 0.1280740201473236,
+      "face_margin": 0.41145792603492737
+    },
+    {
+      "person": "Barry",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.521062970161438,
+      "reid_impostor_max": 0.9902995824813843,
+      "reid_margin": -0.4692366123199463,
+      "face_max": 0.1044599860906601,
+      "face_impostor_max": 0.09706597775220871,
+      "face_margin": 0.0073940083384513855
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.9568590521812439,
+      "reid_impostor_max": 0.9902995824813843,
+      "reid_margin": -0.03344053030014038,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1044599860906601,
+      "face_margin": -0.1044599860906601
+    },
+    {
+      "person": "Evan",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.8991219997406006,
+      "reid_impostor_max": 0.9902995824813843,
+      "reid_margin": -0.09117758274078369,
+      "face_max": 0.09706597775220871,
+      "face_impostor_max": 0.1044599860906601,
+      "face_margin": -0.0073940083384513855
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.9902995824813843,
+      "reid_impostor_max": 0.9850978851318359,
+      "reid_margin": 0.00520169734954834,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1044599860906601,
+      "face_margin": -0.1044599860906601
+    },
+    {
+      "person": "Mike",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.9850978851318359,
+      "reid_impostor_max": 0.9902995824813843,
+      "reid_margin": -0.00520169734954834,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1044599860906601,
+      "face_margin": -0.1044599860906601
+    },
+    {
+      "person": "Steve",
+      "t_sample": 557.25,
+      "bucket_index": 17,
+      "gt_visible": true,
+      "reid_max": 0.9793804883956909,
+      "reid_impostor_max": 0.9902995824813843,
+      "reid_margin": -0.01091909408569336,
+      "face_max": 0.05240242928266525,
+      "face_impostor_max": 0.1044599860906601,
+      "face_margin": -0.05205755680799484
+    },
+    {
+      "person": "Barry",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.5202596187591553,
+      "reid_impostor_max": 0.9873272776603699,
+      "reid_margin": -0.4670676589012146,
+      "face_max": 0.08137541264295578,
+      "face_impostor_max": 0.09216652810573578,
+      "face_margin": -0.010791115462779999
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.9712561368942261,
+      "reid_impostor_max": 0.9873272776603699,
+      "reid_margin": -0.0160711407661438,
+      "face_max": 0.0,
+      "face_impostor_max": 0.09216652810573578,
+      "face_margin": -0.09216652810573578
+    },
+    {
+      "person": "Evan",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.9353300333023071,
+      "reid_impostor_max": 0.9873272776603699,
+      "reid_margin": -0.051997244358062744,
+      "face_max": 0.09216652810573578,
+      "face_impostor_max": 0.08137541264295578,
+      "face_margin": 0.010791115462779999
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.9873272776603699,
+      "reid_impostor_max": 0.9808738231658936,
+      "reid_margin": 0.006453454494476318,
+      "face_max": 0.008354900404810905,
+      "face_impostor_max": 0.09216652810573578,
+      "face_margin": -0.08381162770092487
+    },
+    {
+      "person": "Mike",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.9808738231658936,
+      "reid_impostor_max": 0.9873272776603699,
+      "reid_margin": -0.006453454494476318,
+      "face_max": 0.0,
+      "face_impostor_max": 0.09216652810573578,
+      "face_margin": -0.09216652810573578
+    },
+    {
+      "person": "Steve",
+      "t_sample": 628.75,
+      "bucket_index": 19,
+      "gt_visible": true,
+      "reid_max": 0.9529992341995239,
+      "reid_impostor_max": 0.9873272776603699,
+      "reid_margin": -0.03432804346084595,
+      "face_max": 0.04527755826711655,
+      "face_impostor_max": 0.09216652810573578,
+      "face_margin": -0.04688896983861923
+    },
+    {
+      "person": "Barry",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.5084280967712402,
+      "reid_impostor_max": 0.9844866394996643,
+      "reid_margin": -0.4760585427284241,
+      "face_max": 0.09781496226787567,
+      "face_impostor_max": 0.0858888328075409,
+      "face_margin": 0.011926129460334778
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.9734686017036438,
+      "reid_impostor_max": 0.9844866394996643,
+      "reid_margin": -0.011018037796020508,
+      "face_max": 0.0,
+      "face_impostor_max": 0.09781496226787567,
+      "face_margin": -0.09781496226787567
+    },
+    {
+      "person": "Evan",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.9517468214035034,
+      "reid_impostor_max": 0.9844866394996643,
+      "reid_margin": -0.03273981809616089,
+      "face_max": 0.04984518885612488,
+      "face_impostor_max": 0.09781496226787567,
+      "face_margin": -0.04796977341175079
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.98372483253479,
+      "reid_impostor_max": 0.9844866394996643,
+      "reid_margin": -0.0007618069648742676,
+      "face_max": 0.0227051991969347,
+      "face_impostor_max": 0.09781496226787567,
+      "face_margin": -0.07510976307094097
+    },
+    {
+      "person": "Mike",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.9453506469726562,
+      "reid_impostor_max": 0.9844866394996643,
+      "reid_margin": -0.03913599252700806,
+      "face_max": 0.0,
+      "face_impostor_max": 0.09781496226787567,
+      "face_margin": -0.09781496226787567
+    },
+    {
+      "person": "Steve",
+      "t_sample": 701.75,
+      "bucket_index": 21,
+      "gt_visible": false,
+      "reid_max": 0.9844866394996643,
+      "reid_impostor_max": 0.98372483253479,
+      "reid_margin": 0.0007618069648742676,
+      "face_max": 0.0858888328075409,
+      "face_impostor_max": 0.09781496226787567,
+      "face_margin": -0.011926129460334778
+    },
+    {
+      "person": "Barry",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.5304629802703857,
+      "reid_impostor_max": 0.9838712215423584,
+      "reid_margin": -0.45340824127197266,
+      "face_max": 0.059077877551317215,
+      "face_impostor_max": 0.6161990165710449,
+      "face_margin": -0.5571211390197277
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.9738611578941345,
+      "reid_impostor_max": 0.9838712215423584,
+      "reid_margin": -0.010010063648223877,
+      "face_max": 0.08192265778779984,
+      "face_impostor_max": 0.6161990165710449,
+      "face_margin": -0.5342763587832451
+    },
+    {
+      "person": "Evan",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.9446099996566772,
+      "reid_impostor_max": 0.9838712215423584,
+      "reid_margin": -0.03926122188568115,
+      "face_max": 0.0490524098277092,
+      "face_impostor_max": 0.6161990165710449,
+      "face_margin": -0.5671466067433357
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.9838712215423584,
+      "reid_impostor_max": 0.9738611578941345,
+      "reid_margin": 0.010010063648223877,
+      "face_max": 0.046710848808288574,
+      "face_impostor_max": 0.6161990165710449,
+      "face_margin": -0.5694881677627563
+    },
+    {
+      "person": "Mike",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.9528619647026062,
+      "reid_impostor_max": 0.9838712215423584,
+      "reid_margin": -0.031009256839752197,
+      "face_max": 0.020370157435536385,
+      "face_impostor_max": 0.6161990165710449,
+      "face_margin": -0.5958288591355085
+    },
+    {
+      "person": "Steve",
+      "t_sample": 811.25,
+      "bucket_index": 23,
+      "gt_visible": true,
+      "reid_max": 0.9702526330947876,
+      "reid_impostor_max": 0.9838712215423584,
+      "reid_margin": -0.0136185884475708,
+      "face_max": 0.6161990165710449,
+      "face_impostor_max": 0.08192265778779984,
+      "face_margin": 0.5342763587832451
+    },
+    {
+      "person": "Barry",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.5093154907226562,
+      "reid_impostor_max": 0.9726899862289429,
+      "reid_margin": -0.4633744955062866,
+      "face_max": 0.08026627451181412,
+      "face_impostor_max": 0.10379751771688461,
+      "face_margin": -0.023531243205070496
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.9676998853683472,
+      "reid_impostor_max": 0.9726899862289429,
+      "reid_margin": -0.004990100860595703,
+      "face_max": 0.0,
+      "face_impostor_max": 0.10379751771688461,
+      "face_margin": -0.10379751771688461
+    },
+    {
+      "person": "Evan",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.9313955307006836,
+      "reid_impostor_max": 0.9726899862289429,
+      "reid_margin": -0.04129445552825928,
+      "face_max": 0.10379751771688461,
+      "face_impostor_max": 0.08026627451181412,
+      "face_margin": 0.023531243205070496
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.9711296558380127,
+      "reid_impostor_max": 0.9726899862289429,
+      "reid_margin": -0.0015603303909301758,
+      "face_max": 0.0,
+      "face_impostor_max": 0.10379751771688461,
+      "face_margin": -0.10379751771688461
+    },
+    {
+      "person": "Mike",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.9350647926330566,
+      "reid_impostor_max": 0.9726899862289429,
+      "reid_margin": -0.03762519359588623,
+      "face_max": 0.0,
+      "face_impostor_max": 0.10379751771688461,
+      "face_margin": -0.10379751771688461
+    },
+    {
+      "person": "Steve",
+      "t_sample": 933.75,
+      "bucket_index": 25,
+      "gt_visible": true,
+      "reid_max": 0.9726899862289429,
+      "reid_impostor_max": 0.9711296558380127,
+      "reid_margin": 0.0015603303909301758,
+      "face_max": 0.020595688372850418,
+      "face_impostor_max": 0.10379751771688461,
+      "face_margin": -0.0832018293440342
+    },
+    {
+      "person": "Barry",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.5131502151489258,
+      "reid_impostor_max": 0.9805387854576111,
+      "reid_margin": -0.4673885703086853,
+      "face_max": 0.10487474501132965,
+      "face_impostor_max": 0.1156737431883812,
+      "face_margin": -0.010798998177051544
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.9601580500602722,
+      "reid_impostor_max": 0.9805387854576111,
+      "reid_margin": -0.020380735397338867,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1156737431883812,
+      "face_margin": -0.1156737431883812
+    },
+    {
+      "person": "Evan",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.9805387854576111,
+      "reid_impostor_max": 0.9709806442260742,
+      "reid_margin": 0.009558141231536865,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1156737431883812,
+      "face_margin": -0.1156737431883812
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.9666051268577576,
+      "reid_impostor_max": 0.9805387854576111,
+      "reid_margin": -0.013933658599853516,
+      "face_max": 0.08410733938217163,
+      "face_impostor_max": 0.1156737431883812,
+      "face_margin": -0.031566403806209564
+    },
+    {
+      "person": "Mike",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.9410827159881592,
+      "reid_impostor_max": 0.9805387854576111,
+      "reid_margin": -0.039456069469451904,
+      "face_max": 0.0,
+      "face_impostor_max": 0.1156737431883812,
+      "face_margin": -0.1156737431883812
+    },
+    {
+      "person": "Steve",
+      "t_sample": 1024.0,
+      "bucket_index": 27,
+      "gt_visible": false,
+      "reid_max": 0.9709806442260742,
+      "reid_impostor_max": 0.9805387854576111,
+      "reid_margin": -0.009558141231536865,
+      "face_max": 0.1156737431883812,
+      "face_impostor_max": 0.10487474501132965,
+      "face_margin": 0.010798998177051544
+    },
+    {
+      "person": "Barry",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.5253545641899109,
+      "reid_impostor_max": 0.9776203632354736,
+      "reid_margin": -0.45226579904556274,
+      "face_max": 0.11168911308050156,
+      "face_impostor_max": 0.10594760626554489,
+      "face_margin": 0.005741506814956665
+    },
+    {
+      "person": "Cheryl",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.9567763805389404,
+      "reid_impostor_max": 0.9776203632354736,
+      "reid_margin": -0.020843982696533203,
+      "face_max": 0.0,
+      "face_impostor_max": 0.11168911308050156,
+      "face_margin": -0.11168911308050156
+    },
+    {
+      "person": "Evan",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.9231681823730469,
+      "reid_impostor_max": 0.9776203632354736,
+      "reid_margin": -0.05445218086242676,
+      "face_max": 0.007423105649650097,
+      "face_impostor_max": 0.11168911308050156,
+      "face_margin": -0.10426600743085146
+    },
+    {
+      "person": "Michelle",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.9776203632354736,
+      "reid_impostor_max": 0.973604679107666,
+      "reid_margin": 0.004015684127807617,
+      "face_max": 0.04434777423739433,
+      "face_impostor_max": 0.11168911308050156,
+      "face_margin": -0.06734133884310722
+    },
+    {
+      "person": "Mike",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.9355442523956299,
+      "reid_impostor_max": 0.9776203632354736,
+      "reid_margin": -0.04207611083984375,
+      "face_max": 0.0,
+      "face_impostor_max": 0.11168911308050156,
+      "face_margin": -0.11168911308050156
+    },
+    {
+      "person": "Steve",
+      "t_sample": 1147.5,
+      "bucket_index": 29,
+      "gt_visible": true,
+      "reid_max": 0.973604679107666,
+      "reid_impostor_max": 0.9776203632354736,
+      "reid_margin": -0.004015684127807617,
+      "face_max": 0.10594760626554489,
+      "face_impostor_max": 0.11168911308050156,
+      "face_margin": -0.005741506814956665
+    }
+  ]
+}

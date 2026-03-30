@@ -86,6 +86,17 @@ outputs/
 !LICENSE*
 !README*
 
+# ReID eval weight cache (gdown)
+sample/eval_out/.reid_cache/
+
 # OS files
 .DS_Store
 Thumbs.db
+
+# Matplotlib font cache (local)
+.mpl/
+
+# Local run logs / PIDs
+sample/eval_out/run*.log
+sample/benchmark_run/nohup.log
+sample/benchmark_run/pid.txt

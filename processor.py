@@ -2,6 +2,8 @@
 Core processing logic for interrogation speaker detection.
 """
 
+import os
+import sys
 import cv2
 import numpy as np
 import torch
@@ -10,13 +12,96 @@ from insightface.app import FaceAnalysis
 from pathlib import Path
 
 import config
+from video_sample import _video_timing, get_frame_at_time, iter_fixed_sample_windows
 
 
-def load_face_model():
-    """Load InsightFace model."""
-    app = FaceAnalysis(name='buffalo_s', providers=['CPUExecutionProvider'])
-    app.prepare(ctx_id=0, det_size=(640, 640))
-    return app
+def _onnx_face_providers_for_pack(
+    pack: str,
+    *,
+    force_cpu: bool = False,
+    det_size: tuple = (640, 640),
+):
+    """
+    CUDA > CoreML (macOS only when stable) > CPU.
+    CoreML EP often breaks on buffalo_l or large det_size; use CPU in those cases.
+    """
+    if force_cpu:
+        return ["CPUExecutionProvider"]
+    try:
+        import onnxruntime as ort
+        avail = set(ort.get_available_providers())
+    except Exception:
+        avail = set()
+    if torch.cuda.is_available() and "CUDAExecutionProvider" in avail:
+        return ["CUDAExecutionProvider", "CPUExecutionProvider"]
+    if sys.platform == "darwin":
+        if pack == "buffalo_l" or max(det_size) > 640:
+            return ["CPUExecutionProvider"]
+    if "CoreMLExecutionProvider" in avail:
+        return ["CoreMLExecutionProvider", "CPUExecutionProvider"]
+    return ["CPUExecutionProvider"]
+
+
+def load_face_model(
+    *,
+    face_model_pack=None,
+    det_thresh=None,
+    det_size=None,
+    force_cpu: bool = False,
+):
+    """
+    Load InsightFace. Override kwargs for benchmarks; defaults from config.
+    """
+    pack = face_model_pack if face_model_pack is not None else getattr(
+        config, "FACE_MODEL_PACK", "buffalo_l"
+    )
+    ds = det_size if det_size is not None else getattr(config, "FACE_DET_SIZE", (960, 960))
+    dt = det_thresh if det_thresh is not None else getattr(config, "FACE_DET_THRESH", 0.35)
+    if isinstance(ds, list):
+        ds = tuple(ds)
+    providers = _onnx_face_providers_for_pack(pack, force_cpu=force_cpu, det_size=ds)
+    try:
+        app = FaceAnalysis(name=pack, providers=providers)
+        app.prepare(ctx_id=0, det_thresh=dt, det_size=ds)
+        return app
+    except Exception as e:
+        print(f"Warning: Face providers {providers} failed ({e}), using CPU only")
+        app = FaceAnalysis(name=pack, providers=["CPUExecutionProvider"])
+        app.prepare(ctx_id=0, det_thresh=dt, det_size=ds)
+        return app
+
+
+def _target_image_variants(bgr):
+    """Original + upscales + CLAHE — helps hard cases without blaming photo quality."""
+    h, w = bgr.shape[:2]
+    variants = [("orig", bgr)]
+    for scale in (1.5, 2.0):
+        nw, nh = int(round(w * scale)), int(round(h * scale))
+        if max(nw, nh) > 4096:
+            continue
+        variants.append(
+            (f"scale_{scale}", cv2.resize(bgr, (nw, nh), interpolation=cv2.INTER_CUBIC))
+        )
+    lab = cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB)
+    l_ch, a_ch, b_ch = cv2.split(lab)
+    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+    l2 = clahe.apply(l_ch)
+    variants.append(("clahe", cv2.merge([l2, a_ch, b_ch])))
+    return variants
+
+
+def detect_faces_target_robust(app, bgr):
+    """
+    Run detector on several preprocessed views; returns (faces, image_used).
+    image_used is the array passed to detection (embedding still valid for that view).
+    """
+    for tag, img in _target_image_variants(bgr):
+        faces = app.get(img)
+        if faces:
+            if tag != "orig":
+                print(f"  (target detect fallback: {tag})")
+            return faces, img
+    return [], bgr
 
 
 def extract_target_embeddings(app, target_image_paths):
@@ -38,7 +123,7 @@ def extract_target_embeddings(app, target_image_paths):
             print(f"Warning: Could not read image {img_path}")
             continue
 
-        faces = app.get(img)
+        faces, img_used = detect_faces_target_robust(app, img)
 
         if len(faces) == 0:
             print(f"Warning: No face detected in {img_path}")
@@ -187,31 +272,78 @@ def is_speaking(mouth_scores):
     return avg > config.MOUTH_MOTION_THRESHOLD, avg
 
 
-def get_frame_at_time(video_cap, time_sec, fps=None):
-    """
-    Extract a specific frame from video at given time.
+def _multi_target_results_for_frame(
+    app, embeddings_per_target, frame, prev_frame, start, end, text="",
+):
+    """Run detection once; match each target."""
+    n = len(embeddings_per_target)
+    base = {
+        "start": float(start),
+        "end": float(end),
+        "text": text or "",
+        "target_found": False,
+        "similarity": 0.0,
+        "speaking": False,
+        "confidence": "none",
+    }
 
-    Args:
-        video_cap: OpenCV VideoCapture
-        time_sec: Time in seconds
-        fps: Frame rate (read from video if None)
+    if frame is None:
+        return [dict(base) for _ in range(n)]
 
-    Returns:
-        Frame as numpy array or None if failed
-    """
-    if fps is None:
-        fps = video_cap.get(cv2.CAP_PROP_FPS)
+    faces = detect_faces_in_frame(app, frame)
+    out = []
+    for tembs in embeddings_per_target:
+        result = dict(base)
+        if not faces or not tembs:
+            out.append(result)
+            continue
+        best_sim, matched_face = match_target_face(faces, tembs)
+        if best_sim > 0:
+            result["target_found"] = True
+            result["similarity"] = round(best_sim, 3)
+            if best_sim >= config.CONFIDENCE_HIGH:
+                result["confidence"] = "high"
+            elif best_sim >= config.CONFIDENCE_MEDIUM:
+                result["confidence"] = "medium"
+            elif best_sim >= config.CONFIDENCE_LOW:
+                result["confidence"] = "low"
+            if prev_frame is not None and matched_face is not None:
+                motion_score = mouth_motion_score(
+                    matched_face["bbox"], frame, prev_frame
+                )
+                speaking, _ = is_speaking([motion_score])
+                result["speaking"] = speaking
+        out.append(result)
+    return out
 
-    frame_idx = int(time_sec * fps)
-    frame_idx = max(0, min(frame_idx, int(video_cap.get(cv2.CAP_PROP_FRAME_COUNT)) - 1))
 
-    video_cap.set(cv2.CAP_PROP_POS_FRAMES, frame_idx)
-    ret, frame = video_cap.read()
+def _collect_fixed_timeline_multi_target(
+    cap, app, embeddings_per_target, fps, *, sample_fps=None, frame_step=None,
+):
+    """Append one row per target per fixed window; returns results_per_target lists."""
+    n_targets = len(embeddings_per_target)
+    results_per_target = [[] for _ in range(n_targets)]
+    for t0, t1 in iter_fixed_sample_windows(cap, sample_fps=sample_fps, frame_step=frame_step):
+        t_mid = (t0 + t1) / 2.0
+        frame = get_frame_at_time(cap, t_mid, fps)
+        prev_frame = get_frame_at_time(cap, max(0.0, t_mid - 0.1), fps)
+        row = _multi_target_results_for_frame(
+            app, embeddings_per_target, frame, prev_frame, t0, t1, "",
+        )
+        for ti in range(n_targets):
+            results_per_target[ti].append(row[ti])
+    return results_per_target
 
-    return frame if ret else None
 
+def _collect_fixed_timeline_single_target(
+    cap, app, embeddings_per_target, fps, *, sample_fps=None, frame_step=None,
+):
+    return _collect_fixed_timeline_multi_target(
+        cap, app, embeddings_per_target, fps, sample_fps=sample_fps, frame_step=frame_step,
+    )
 
-def process_video(video_path, target_embeddings, whisper_result=None):
+def process_video(video_path, target_embeddings, whisper_result=None, face_app=None,
+                  sample_fps=None, frame_step=None):
     """
     Main processing pipeline.
 
@@ -219,34 +351,37 @@ def process_video(video_path, target_embeddings, whisper_result=None):
         video_path: Path to video file
         target_embeddings: List of target face embeddings
         whisper_result: WhisperX result dict (optional)
+        face_app: Reuse an existing FaceAnalysis instance (optional)
 
     Returns:
         List of segment results
     """
-    app = load_face_model()
+    app = face_app if face_app is not None else load_face_model()
     cap = cv2.VideoCapture(str(video_path))
 
     if not cap.isOpened():
         raise ValueError(f"Cannot open video: {video_path}")
 
-    fps = cap.get(cv2.CAP_PROP_FPS)
-    total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-    duration = total_frames / fps if fps > 0 else 0
+    fps, total_frames, duration = _video_timing(cap)
 
     print(f"Video: {video_path}, FPS: {fps:.1f}, Duration: {duration:.1f}s, Frames: {total_frames}")
 
     results = []
 
     if whisper_result is not None:
-        # Process each whisper segment
         for seg in whisper_result.get("segments", []):
             seg_result = process_segment(
                 cap, app, target_embeddings, seg, fps
             )
             results.append(seg_result)
     else:
-        # No whisper: scan video frames directly
-        results = scan_frames(cap, app, target_embeddings, fps)
+        sf, st = sample_fps, frame_step
+        if sf is None and st is None:
+            sf = float(getattr(config, "VIDEO_SAMPLE_FPS", 1.0) or 1.0)
+        rows_mt = _collect_fixed_timeline_single_target(
+            cap, app, [target_embeddings], fps, sample_fps=sf, frame_step=st
+        )
+        results = rows_mt[0]
 
     cap.release()
     return results
@@ -321,6 +456,77 @@ def process_segment(cap, app, target_embeddings, segment, fps):
     return result
 
 
+def process_segment_multi_target(cap, app, embeddings_per_target, segment, fps):
+    """
+    One Whisper segment, one face detection pass, match each target embedding list.
+    embeddings_per_target[i] is a list of ndarrays (usually one reference).
+    """
+    start = segment["start"]
+    end = segment["end"]
+    text = segment.get("text", "")
+
+    mid_time = (start + end) / 2
+    frame = get_frame_at_time(cap, mid_time, fps)
+    prev_frame = get_frame_at_time(cap, max(0, mid_time - 0.1), fps)
+    return _multi_target_results_for_frame(
+        app, embeddings_per_target, frame, prev_frame, start, end, text,
+    )
+
+
+def process_video_multi_targets(
+    video_path,
+    embeddings_per_target,
+    whisper_result=None,
+    face_app=None,
+    face_sim_threshold=None,
+    sample_fps=None,
+    frame_step=None,
+):
+    """
+    One detection per Whisper segment, or per fixed-FPS / frame_step window.
+    embeddings_per_target: list length N; each item is list of embeddings for that target.
+    Provide exactly one of: whisper_result, sample_fps, frame_step (or rely on config default
+    sample_fps when whisper_result is None and both are None).
+    """
+    old_th = config.FACE_SIM_THRESHOLD
+    if face_sim_threshold is not None:
+        config.FACE_SIM_THRESHOLD = face_sim_threshold
+    try:
+        app = face_app if face_app is not None else load_face_model()
+        cap = cv2.VideoCapture(str(video_path))
+        if not cap.isOpened():
+            raise ValueError(f"Cannot open video: {video_path}")
+
+        fps, total_frames, duration = _video_timing(cap)
+        print(
+            f"Video (multi-target): {video_path}, FPS: {fps:.1f}, "
+            f"Duration: {duration:.1f}s, targets: {len(embeddings_per_target)}"
+        )
+
+        n_targets = len(embeddings_per_target)
+        results_per_target = [[] for _ in range(n_targets)]
+
+        if whisper_result is not None:
+            for seg in whisper_result.get("segments", []):
+                row = process_segment_multi_target(
+                    cap, app, embeddings_per_target, seg, fps
+                )
+                for ti in range(n_targets):
+                    results_per_target[ti].append(row[ti])
+        else:
+            sf, st = sample_fps, frame_step
+            if sf is None and st is None:
+                sf = float(getattr(config, "VIDEO_SAMPLE_FPS", 1.0) or 1.0)
+            results_per_target = _collect_fixed_timeline_multi_target(
+                cap, app, embeddings_per_target, fps, sample_fps=sf, frame_step=st
+            )
+
+        cap.release()
+        return results_per_target
+    finally:
+        config.FACE_SIM_THRESHOLD = old_th
+
+
 def scan_frames(cap, app, target_embeddings, fps):
     """
     Scan video frames without whisper (for face-only detection).
@@ -370,12 +576,29 @@ def scan_frames(cap, app, target_embeddings, fps):
     return results
 
 
+def _asr_device_and_compute_type():
+    """faster-whisper / CTranslate2: CUDA or CPU (no Metal backend in CTranslate2)."""
+    if torch.cuda.is_available():
+        return "cuda", "float16"
+    return "cpu", "int8"
+
+
+def _align_torch_device():
+    """PyTorch alignment models: CUDA, else MPS on Apple Silicon, else CPU."""
+    if torch.cuda.is_available():
+        return "cuda"
+    mps = getattr(torch.backends, "mps", None)
+    if mps is not None and mps.is_available():
+        return "mps"
+    return "cpu"
+
+
 def transcribe_audio(audio_path, model_name=None):
     """
-    Transcribe audio using WhisperX.
+    Transcribe audio using WhisperX (faster-whisper backend + wav2vec2 align).
 
     Args:
-        audio_path: Path to audio file (or video file)
+        audio_path: Path to audio or video file (ffmpeg decodes via load_audio)
         model_name: Whisper model name (uses config default if None)
 
     Returns:
@@ -384,17 +607,60 @@ def transcribe_audio(audio_path, model_name=None):
     if model_name is None:
         model_name = config.WHISPER_MODEL
 
-    print(f"Loading Whisper model: {model_name}")
-    model = whisperx.load_model(model_name, "cpu")
+    asr_device, asr_ct = _asr_device_and_compute_type()
+    align_device = _align_torch_device()
+    cpu_threads = max(4, (os.cpu_count() or 8))
 
-    print(f"Transcribing: {audio_path}")
-    result = model.transcribe(audio_path)
+    print(
+        f"Loading WhisperX ASR: {model_name} (device={asr_device}, compute_type={asr_ct}, threads={cpu_threads})"
+    )
+    model = whisperx.load_model(
+        model_name,
+        asr_device,
+        compute_type=asr_ct,
+        threads=cpu_threads if asr_device == "cpu" else 4,
+        vad_method="silero",
+    )
 
-    # Align timestamps
+    print(f"Loading audio: {audio_path}")
+    audio = whisperx.load_audio(str(audio_path))
+    batch_size = 16 if asr_device == "cuda" else 4
+    print("Transcribing...")
+    result = model.transcribe(audio, batch_size=batch_size)
+
+    print(f"Aligning with PyTorch device={align_device} (MPS/CUDA when available)")
     try:
-        model_a, metadata = whisperx.load_align_model(language_code=result["language"])
-        result = whisperx.align(result["segments"], model_a, metadata, audio_path, "cpu")
+        model_a, metadata = whisperx.load_align_model(
+            language_code=result["language"],
+            device=align_device,
+        )
+        result = whisperx.align(
+            result["segments"],
+            model_a,
+            metadata,
+            audio,
+            align_device,
+            return_char_alignments=False,
+        )
     except Exception as e:
-        print(f"Warning: Alignment failed: {e}")
+        if align_device != "cpu":
+            print(f"Warning: Alignment on {align_device} failed ({e}); retrying on CPU")
+            try:
+                model_a, metadata = whisperx.load_align_model(
+                    language_code=result["language"],
+                    device="cpu",
+                )
+                result = whisperx.align(
+                    result["segments"],
+                    model_a,
+                    metadata,
+                    audio,
+                    "cpu",
+                    return_char_alignments=False,
+                )
+            except Exception as e2:
+                print(f"Warning: Alignment failed: {e2}")
+        else:
+            print(f"Warning: Alignment failed: {e}")
 
     return result

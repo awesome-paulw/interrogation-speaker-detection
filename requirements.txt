@@ -5,9 +5,10 @@ opencv-python>=4.8
 numpy>=1.24
 pandas>=2.0
 
-# Whisper
-openai-whisper>=20231117
+# Transcription + forced alignment (WhisperX; needs ffmpeg on PATH)
+whisperx>=3.1.0
 torch>=2.0
+torchvision>=0.15
 torchaudio>=2.0
 
 # Optional: Audio enhancement for noisy environments

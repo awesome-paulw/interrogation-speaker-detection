@@ -1,0 +1,210 @@
+{
+  "video": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/videoplayback.1774778233497.publer.com.mp4",
+  "target_image": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/606c3085101e043d7b8e339430aa46af.png",
+  "video_timeline": "fixed",
+  "whisper_model": null,
+  "sample_fps": null,
+  "frame_step": 1440,
+  "face_model_pack": "buffalo_s",
+  "metrics": {
+    "segments_total": 21,
+    "target_found_segments": 1,
+    "segment_hit_rate": 0.047619047619047616,
+    "speaking_when_found": 0,
+    "speaking_rate_among_hits": 0.0,
+    "mean_similarity_when_found": 0.635,
+    "image": "606c3085101e043d7b8e339430aa46af.png",
+    "skipped": false
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 180.0,
+      "end": 240.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 240.0,
+      "end": 300.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 300.0,
+      "end": 360.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 360.0,
+      "end": 420.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 420.0,
+      "end": 480.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 480.0,
+      "end": 540.0,
+      "text": "",
+      "target_found": true,
+      "similarity": 0.635,
+      "speaking": false,
+      "confidence": "high"
+    },
+    {
+      "start": 540.0,
+      "end": 600.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 600.0,
+      "end": 660.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 660.0,
+      "end": 720.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 720.0,
+      "end": 780.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 780.0,
+      "end": 840.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 840.0,
+      "end": 900.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 900.0,
+      "end": 960.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 960.0,
+      "end": 1020.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1020.0,
+      "end": 1080.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1080.0,
+      "end": 1140.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1140.0,
+      "end": 1200.0,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    },
+    {
+      "start": 1200.0,
+      "end": 1251.5833333333333,
+      "text": "",
+      "target_found": false,
+      "similarity": 0.0,
+      "speaking": false,
+      "confidence": "none"
+    }
+  ]
+}

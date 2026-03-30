@@ -1,0 +1,4 @@
+# Optional: person ReID eval (scripts/eval_reid_top6_recall.py --reid-backbone osnet_market1501)
+torchreid>=0.2.5
+gdown>=4.6
+tensorboard>=2.10
