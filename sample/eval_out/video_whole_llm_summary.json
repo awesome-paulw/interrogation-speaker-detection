@@ -1,0 +1,25 @@
+{
+  "whisper_cache": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/.whisper_cache_large-v3.json",
+  "llama_model": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/.llama_models/Qwen3.5-0.8B-Q4_K_M.gguf",
+  "prompt_char_count": 25187,
+  "note": "No speaker diarization; speaker count is heuristic only.",
+  "llama_cli": {
+    "cmd": [
+      "llama-cli",
+      "-m",
+      "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/.llama_models/Qwen3.5-0.8B-Q4_K_M.gguf",
+      "-cnv",
+      "-st",
+      "-rea",
+      "off",
+      "-f",
+      "/var/folders/_3/pxjjnddx09d5z0snztdgjvcc0000gn/T/tmpj9kepbsd.txt",
+      "-n",
+      "1024",
+      "--no-warmup"
+    ],
+    "returncode": 0
+  },
+  "llm_answer_markdown": "### 主题与要点\n\n公司安全团队建议至少每年进行一次全面的安全评估，以确保能识别数据泄露、勒索软件等风险。评估不仅旨在合规，更旨在建立持续的教育体系，让用户了解自身脆弱性并掌握应对方法，从而防止 95% 的威胁。\n\n### 说话人信息\n\n（无说话人分离故不能计数。转写中多次出现，但未提取明确区分所有人员的姓名列表，只能推断为单数说话者或团队讨论，无法准确列出具体人名。）\n\n### 自检\n\n（未添加转写中未出现的任何具体人名、事实细节或情节。）",
+  "llm_output_raw": "\nLoading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b \b\n\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b8500-342d6125b\nmodel      : Qwen3.5-0.8B-Q4_K_M.gguf\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read               add a text file\n\n\n> 【角色】你是严谨的转写摘要员，只根据下方英文 Whisper 转写作答。\n\n【必须遵守】\n1) 严禁编造：不得捏造转写里不存在的人名、数字、金句、情节；不得把猜测写成事实。\n2) 概括时用语要保守：使用「转写中多次出现」「似乎讨论」等，避免绝对化断言。\n3) 说话人数量：没有声纹/说话人分离时，**禁止**输出「共 N 个说话人」这类单一整数结论。\n   只允许二选一表述：(A) � ... (truncated)\n\n|\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b### 主题与要点\n\n公司安全团队建议至少每年进行一次全面的安全评估，以确保能识别数据泄露、勒索软件等风险。评估不仅旨在合规，更旨在建立持续的教育体系，让用户了解自身脆弱性并掌握应对方法，从而防止 95% 的威胁。\n\n### 说话人信息\n\n（无说话人分离故不能计数。转写中多次出现，但未提取明确区分所有人员的姓名列表，只能推断为单数说话者或团队讨论，无法准确列出具体人名。）\n\n### 自检\n\n（未添加转写中未出现的任何具体人名、事实细节或情节。）\n\n[ Prompt: 1320.1 t/s | Generation: 59.7 t/s ]\n\nExiting...\n\nload_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/0.9.9/libexec/libggml-blas.so\nggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices\nggml_metal_library_init: using embedded metal library\nggml_metal_library_init: loaded in 0.030 sec\nggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)\nggml_metal_device_init: GPU name:   MTL0\nggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)\nggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)\nggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)\nggml_metal_device_init: simdgroup reduction   = true\nggml_metal_device_init: simdgroup matrix mul. = true\nggml_metal_device_init: has unified memory    = true\nggml_metal_device_init: has bfloat            = true\nggml_metal_device_init: has tensor            = false\nggml_metal_device_init: use residency sets    = true\nggml_metal_device_init: use shared buffers    = true\nggml_metal_device_init: recommendedMaxWorkingSetSize  =  5726.63 MB\nload_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/0.9.9/libexec/libggml-metal.so\nload_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/0.9.9/libexec/libggml-cpu-apple_m2_m3.so\nllama_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |\nllama_memory_breakdown_print: |   - MTL0 (Apple M2)    |  5461 = 1074 + (4386 =   497 +    3091 +     798) +           0 |\nllama_memory_breakdown_print: |   - Host               |                  714 =   198 +       0 +     516                |\nggml_metal_free: deallocating\n"
+}

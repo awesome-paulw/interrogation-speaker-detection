@@ -100,3 +100,6 @@ Thumbs.db
 sample/eval_out/run*.log
 sample/benchmark_run/nohup.log
 sample/benchmark_run/pid.txt
+
+# Local GGUF weights (llama.cpp)
+.llama_models/

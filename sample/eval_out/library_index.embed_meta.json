@@ -1,0 +1,12 @@
+{
+  "library_index_path": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/library_index.json",
+  "faiss_path": "/Users/zhuocheng-wang/Desktop/stminipol/interrogation-speaker-detection/sample/eval_out/library_index.faiss",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dim": 384,
+  "num_vectors": 2,
+  "video_ids": [
+    "sample_panel",
+    "sample_panel_second_row"
+  ],
+  "note": "Vectors are L2-normalized; inner product = cosine similarity."
+}

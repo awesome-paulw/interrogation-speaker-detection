@@ -1,0 +1,16 @@
+[
+  {
+    "id": "sample_panel",
+    "video": "../sample/videoplayback.1774778233497.publer.com.mp4",
+    "florence_evidence": "../sample/eval_out/florence_full_20min_evidence.json",
+    "whisper_cache": "../sample/eval_out/.whisper_cache_large-v3.json",
+    "person_dialogue": "../sample/eval_out/person_dialogue_florence_whisper.json"
+  },
+  {
+    "id": "sample_panel_second_row",
+    "video": "../sample/videoplayback.1774778233497.publer.com.mp4",
+    "florence_evidence": "../sample/eval_out/florence_full_20min_evidence.json",
+    "whisper_cache": "../sample/eval_out/.whisper_cache_large-v3.json",
+    "person_dialogue": "../sample/eval_out/person_dialogue_florence_whisper.json"
+  }
+]
